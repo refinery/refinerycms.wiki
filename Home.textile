@@ -18,7 +18,7 @@ h3. Overview Site
 
 h3. Tutorial Site
 
-"http://resolve.github.com/refinerycms":http://resolve.github.com/refinerycms
+"http://tutorials.refinerycms.org":http://tutorials.refinerycms.org
 
 h3. Google Groups
 
