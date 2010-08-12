@@ -1,0 +1,3 @@
+Tutorials are now hosted at http://resolve.github.com/refinerycms/
+
+Please go there to view and add your own.
