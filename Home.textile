@@ -1,5 +1,6 @@
 h1. Refinery CMS
-h2. Ruby on Rails Content Management
+
+Ruby on Rails Content Management
 
 h3. Refinery is the easiest way to build great websites. 
 And when we say easy, we mean it.
