@@ -3,6 +3,3 @@
 A one-click 'save and insert' on the image picker. [stevenheidel]
 
 Package Refinery as multiple gems. [myabc]
-
-Add documentation on how to quickly/easily deploy to Heroku (I'm still having trouble) [Andrew]
--- Check out the "tutorials site":http://tutorials.refinerycms.org or ask me on "IRC":irc://irc.freenode.net/#refinerycms . [stevenheidel]
