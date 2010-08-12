@@ -1,6 +1,6 @@
 h4. If you list your plugin here then it is more likely that it will be tested for compatibility with each minor and major version release (and updated for you if there are problems!) 
 
-* "News":http://github.com/resolve/refinerycms-blog by "Resolve Digital":http://www.resolvedigital.co.nz - simply blog plugin with comment moderation and categories.
+* "Blog":http://github.com/resolve/refinerycms-blog by "Resolve Digital":http://www.resolvedigital.co.nz - simply blog plugin with comment moderation and categories.
 
 * "News":http://github.com/resolve/refinerycms-news by "Resolve Digital":http://www.resolvedigital.co.nz - allows you to post updates to the news section of your website. __(originally part of refinery core, now optional)__
 
