@@ -1,4 +1,4 @@
 Welcome to the Refinery wiki!
 
 See our google group at:
-http://groups.google.com/group/refinery-cms
+"http://groups.google.com/group/refinery-cms":http://groups.google.com/group/refinery-cms
