@@ -12,7 +12,9 @@ And when we say easy, we mean it.
 * Modular and extendable.
 
 h3. Overview Site (includes screencasts)
+
 "http://refinerycms.com":http://refinerycms.com
 
 h3. Google Groups
+
 "http://groups.google.com/group/refinery-cms":http://groups.google.com/group/refinery-cms
