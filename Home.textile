@@ -18,3 +18,7 @@ h3. Overview Site (includes screencasts)
 h3. Google Groups
 
 "http://groups.google.com/group/refinery-cms":http://groups.google.com/group/refinery-cms
+
+h3. Code
+
+"http://github.com/resolve/Refinery/tree/master":http://github.com/resolve/Refinery/tree/master
