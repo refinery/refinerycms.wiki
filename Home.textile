@@ -11,9 +11,9 @@ And when we say easy, we mean it.
 * Light weight
 * Modular and extendable.
 
-h3. Overview Site (includes screencasts)
+h3. Overview Site
 
-"http://refinerycms.com":http://refinerycms.com
+"http://refinerycms.com":http://refinerycms.com (includes screencasts)
 
 h3. Google Groups
 
