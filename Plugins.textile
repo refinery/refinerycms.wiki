@@ -15,3 +15,5 @@ h4. If you list your plugin here then it is more likely that it will be tested f
 * "Music":http://github.com/unixcharles/refinerycms-music by "Charles Barbier":http://charlesbarbier.com - allows you to manage a music section, useful for band website.
 
 * "Messages":http://github.com/parndt/refinerycms-messages by "Philip Arndt":http://www.resolvedigital.co.nz - allows you to simply add and link to audio or video messages produced by your company by hooking into Refinery CMS' files capability.
+
+* "Podcasts":http://github.com/djones/refinerycms-podcast by "David Jones":http://d-jones.com - allows you to manage podcasts on your website and provide iTunes with a compatible feed so you can publish your podcasts directly to iTunes.
