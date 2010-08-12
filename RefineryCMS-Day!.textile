@@ -15,3 +15,5 @@ The goal of RefineryCMS Day will be to get the rails3 branch working with Rails 
 h2. What needs to be done beforehand?
 
 File a ridiculous number of issues in the issue tracker related to RefineryCMS running on Rails 3. Also include feature suggestions, etc.
+
+We need to write more Cucumber tests (by we, that means YOU too) otherwise we won't know what's broken under Rails3!
