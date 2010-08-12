@@ -1,2 +1,2 @@
-* demlicious (currently ships with Refinery)
+* demolicious (currently ships with Refinery)
 * hemingway (currently ships with Refinery)
