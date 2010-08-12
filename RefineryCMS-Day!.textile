@@ -1,0 +1,17 @@
+h2. Date
+
+Mark what days you are available here: "http://www.doodle.com/hb2d8vu4zd5z64g2":http://www.doodle.com/hb2d8vu4zd5z64g2
+
+Currently it looks like Saturday August 7th will be the best day.
+
+h2. Time
+
+RefineryCMS Day will run from 9am to the next 9am UTC. You need not be there the whole time, the only reason for the 24-hour timeline is so everyone across the world can participate.
+
+h2. Goal
+
+The goal of RefineryCMS Day will be to get the rails3 branch working with Rails 3. That way the 0.9.8 gem will be Rails 3 compatible, and will be one of the first CMSs to do so.
+
+h2. What needs to be done beforehand?
+
+File a ridiculous number of issues in the issue tracker related to RefineryCMS running on Rails 3. Also include feature suggestions, etc.
