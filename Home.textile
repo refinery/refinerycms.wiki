@@ -1,4 +1,4 @@
-h1. Refinery CMS
+h2. Refinery CMS
 
 Ruby on Rails Content Management
 
