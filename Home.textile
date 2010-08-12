@@ -20,6 +20,10 @@ h3. Google Groups
 
 "http://groups.google.com/group/refinery-cms":http://groups.google.com/group/refinery-cms
 
+h3. API/Developer Documentation
+
+"http://api.refinerycms.org":http://api.refinerycms.org
+
 h3. Code
 
 "http://github.com/resolve/refinerycms":http://github.com/resolve/refinerycms
