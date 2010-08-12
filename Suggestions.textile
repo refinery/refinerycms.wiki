@@ -1,0 +1,5 @@
+(Add your ideas here)
+
+A one-click 'save and insert' on the image picker. [stevenheidel]
+
+Package Refinery as multiple gems. [myabc]
