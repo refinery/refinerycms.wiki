@@ -16,6 +16,10 @@ h3. Overview Site
 
 "http://refinerycms.com":http://refinerycms.com (includes screencasts)
 
+h3. Tutorial Site
+
+"http://resolve.github.com/refinerycms":http://resolve.github.com/refinerycms
+
 h3. Google Groups
 
 "http://groups.google.com/group/refinery-cms":http://groups.google.com/group/refinery-cms
