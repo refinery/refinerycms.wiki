@@ -1,4 +1,7 @@
+* "News":http://github.com/resolve/refinerycms-news by "Resolve Digital":http://www.resolvedigital.co.nz - allows you to post updates to the news section of your website. __(originally part of refinery core, now optional)__
 * "Portfolio":http://github.com/resolve/refinerycms-portfolio by "Resolve Digital":http://www.resolvedigital.co.nz - allows you to have collections of images with thumbnails etc. We find it useful for artists, architects and other professionals who need to showcase their work.
 * "Site Search":http://github.com/resolve/refinerycms-search by "Resolve Digital":http://www.resolvedigital.co.nz - basic site search that allows you to search over not just pages but anything in your site.
 * "Testimonials":http://github.com/tsdbrown/refinery_testimonials  by "Luke Brown":http://www.tsdbrown.com - allows you to display testimonials on a single page or randomly have them show throughout any page.
 * "Jobs":http://github.com/rafamvc/jobs-refinery by Rafael Cardoso - allows you to post job openings and receive job applications on your website.  
+* "Blog":http://github.com/unixcharles/refinerycms-blog by "Charles Barbier":http://charlesbarbier.com - allows you to post article with comments in a blog section for your website. 
+* "Music":http://github.com/unixcharles/refinerycms-music by "Charles Barbier":http://charlesbarbier.com - allows you to manage a music section, useful for band website.
