@@ -9,3 +9,5 @@ Add a dashboard feed so you know when your site has been updated. [stevenheidel]
 Show the user who made the change on the dashboard list. [stevenheidel]
 
 DRY up file lists. [stevenheidel]
+
+Make a standard API for plugin installation, updates, and copying files to public. [parndt]
