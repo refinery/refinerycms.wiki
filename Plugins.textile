@@ -1,0 +1,2 @@
+* "Portfolio":http://github.com/resolve/refinery-portfolio - allows you to have collections of images with thumbnails etc. We find it useful for artists, architects and other professionals who need to showcase their work.
+* "Site Search":http://github.com/resolve/refinery-search - basic site search that allows you to search over not just pages but anything in your site.
