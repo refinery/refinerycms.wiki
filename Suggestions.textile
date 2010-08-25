@@ -15,3 +15,5 @@ Make a standard API for plugin installation, updates, and copying files to publi
 Ability to Turn off Inquiry Spam Filter, I keep getting tons of false positives on a client's website, bad for business! [hulihanapplications]
 
 Allow User to change their own login, without requiring access to the Users plugin. [stevenheidel]
+
+Core is too big, split into Base and Core. [stevenheidel]
