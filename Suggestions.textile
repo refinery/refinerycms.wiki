@@ -13,3 +13,5 @@ DRY up file lists. [stevenheidel]
 Make a standard API for plugin installation, updates, and copying files to public. [parndt]
 
 Ability to Turn off Inquiry Spam Filter, I keep getting tons of false positives on a client's website, bad for business! [hulihanapplications]
+
+Allow User to change their own login, without requiring access to the Users plugin. [stevenheidel]
