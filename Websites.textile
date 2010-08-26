@@ -1,7 +1,0 @@
-h2. RefineryCMS website showcase (add yours here):
-
-* "Resolve Digital":http://www.resolvedigital.com
-* "Refinery CMS":http://www.refinerycms.com
-* "scrum.dk":http://scrum.dk
-* "Network Redux":http://www.networkredux.com
-* "Orchard Hills Church":http://www.orchardhillschurch.org
