@@ -9,29 +9,30 @@
 
 ### Rails 3.0 Support
 
-We've started an effort to move to Rails 3.0 - in fact, you are currently
-viewing the Rails 3.0 branch.
-
 Work items still to do:
 
 * Rework to exploit Rails 3 initialization hooks correctly (medium).
+  - Don't know what that means
 * Cucumber tests (medium) to check for regressions.
-* Explore making the application into multiple gems, managed by Bundler (as a
-  reference, refer to Spree: http://github.com/railsdog/spree)
+  - Covered above
+* Explore making the application into multiple gems, managed by Bundler (as a reference, refer to Spree: http://github.com/railsdog/spree)
+  - Went with only one gem instead
 * Migrate to new generator API  (low).
+  - Done!
 * Migrate to new Mailer API (low).
+  - Done!
 * Fix other deprecations (low).
+  - Only one is that save(:validate => false) weird warning.
 * Figure out how to setup dragonfly for Heroku (medium).
-
-Join the IRC channel on freenode.net #refinerycms on August 7th to contribute!
+  - Steven is on it.
 
 ### I18n support
 
 * Check all the views for missing translations
   - You can run a rake task with your locale e.g for Slovenian:
   ``rake translate:lost_in_translation LOCALE=sl``
-    
 * Translate models and model attributes used in forms (Rails 2.3.8 supports translation form labels!)
+  - Done?
 * Javascript messages etc:
   - http://github.com/fnando/i18n-js
 * Add in i18n support for the front-end as well
