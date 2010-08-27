@@ -50,3 +50,5 @@ Work items still to do:
 * WYMEditor and the dialogs are the weakest areas right now.
 
 ## Organise a party and media for 1.0 release
+
+* Looking forward to this the most.
