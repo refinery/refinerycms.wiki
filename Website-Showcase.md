@@ -1,4 +1,4 @@
-## RefineryCMS website showcase (add yours here):
+## Example Site Showcase (add yours here):
 
 * [Advantage Gate Products](http://advantagegateproducts.com/) - good example of the portfolio plugin under "Image Gallery"
 * [EPI](http://epi.com/) - site that maintains a lot of information
