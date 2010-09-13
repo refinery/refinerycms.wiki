@@ -1,6 +1,7 @@
 ## (add yours here):
 
 * [Advantage Gate Products](http://advantagegateproducts.com/) - good example of the portfolio plugin under "Image Gallery"
+* [SF Advertiser](http://www.sfadvertiser.com/) - full custom web app with Refinery
 * [EPI](http://epi.com/) - site that maintains a lot of information
 * [Dog-Wa](http://dog-wa.com/) - has ecommerce support (using a Resolve Digital engine)
 * [Marque Foods](http://marquefoods.com/) - medium sized desert site
@@ -52,7 +53,6 @@
 * [Jewish Federation of Silicon Valley](http://www.jvalley.org/)
 * [Good Works Foundation](http://www.goodworks.org/)
 * [Grand Gate Designs](http://www.grandgatedesigns.com/)
-* [SF Advertiser](http://www.sfadvertiser.com/) - full custom web app with Refinery
 * [Ruby on Rails NZ](http://rubyonrails.co.nz/)
 * [Resolve Digital](http://www.resolvedigital.com)
 * [Refinery CMS](http://www.refinerycms.com)
