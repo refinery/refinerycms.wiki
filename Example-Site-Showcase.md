@@ -4,7 +4,8 @@ If you've got a site live using Refinery CMS add it to the list to show others w
 * [SF Advertiser](http://www.sfadvertiser.com/) - full custom web app with Refinery
 * [EPI](http://epi.com/) - site that maintains a lot of information
 * [Dog-Wa](http://dog-wa.com/) - has ecommerce support (using a Resolve Digital engine)
-* [Marque Foods](http://marquefoods.com/) - medium sized desert site
+* [Marque Foods](http://marquefoods.com/) - medium sized dessert site
+* [Rogers Foundation](http://rogersfoundation.org)
 * [The Alternative Board](http://tabsmc.com/)
 * [Sudoku Real Edition for iPad](http://sudokurealedition.com/)
 * [California Government Business Travel Program](http://www.caltravelstore.com/)
