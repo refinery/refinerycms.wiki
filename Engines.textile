@@ -1,12 +1,14 @@
-* "Theming":http://github.com/resolve/refinerycms-theming by "Resolve Digital":http://www.resolvedigital.co.nz - Allows you to package all your views, stylesheets, javascripts and images into a theme that sits under app_root/themes/. This is good if you want to reuse your theme in another Refinery project __(originally part of refinery core, now optional)__
+* "Theming":http://github.com/resolve/refinerycms-theming by "Resolve Digital":http://www.resolvedigital.com - Allows you to package all your views, stylesheets, javascripts and images into a theme that sits under app_root/themes/. This is good if you want to reuse your theme in another Refinery project __(originally part of refinery core, now optional)__
 
-* "News":http://github.com/resolve/refinerycms-news by "Resolve Digital":http://www.resolvedigital.co.nz - allows you to post updates to the news section of your website. __(originally part of refinery core, now optional)__
+* "News":http://github.com/resolve/refinerycms-news by "Resolve Digital":http://www.resolvedigital.com - allows you to post updates to the news section of your website. __(originally part of refinery core, now optional)__
 
-* "Portfolio":http://github.com/resolve/refinerycms-portfolio by "Resolve Digital":http://www.resolvedigital.co.nz - allows you to have collections of images with thumbnails etc. We find it useful for artists, architects and other professionals who need to showcase their work.
+* "Portfolio":http://github.com/resolve/refinerycms-portfolio by "Resolve Digital":http://www.resolvedigital.com - allows you to have collections of images with thumbnails etc. We find it useful for artists, architects and other professionals who need to showcase their work.
 
-* "Blog":http://github.com/resolve/refinerycms-blog by "Resolve Digital":http://www.resolvedigital.co.nz - A simple and beautifully made blog engine for Refinery CMS. It supports posts, comments and categories. Comment moderation can be enabled.
+* "Blog":http://github.com/resolve/refinerycms-blog by "Resolve Digital":http://www.resolvedigital.com - A simple and beautifully made blog engine for Refinery CMS. It supports posts, comments and categories. Comment moderation can be enabled.
 
-* "Site Search":http://github.com/resolve/refinerycms-search by "Resolve Digital":http://www.resolvedigital.co.nz - basic site search that allows you to search over not just pages but anything in your site.
+* "Site Search":http://github.com/resolve/refinerycms-search by "Resolve Digital":http://www.resolvedigital.com - basic site search that allows you to search over not just pages but anything in your site.
+
+* "Page Images":http://github.com/resolve/refinerycms-page-images by "Resolve Digital":http://www.resolvedigital.com - adds a new "Images" tab when editing a page so you can associate one or more images with any page. This then allows you to go @page.images on the front end view and create quick image galleries or slideshows.
 
 * "Testimonials":http://github.com/tsdbrown/refinery_testimonials  by "Luke Brown":http://www.tsdbrown.com - allows you to display testimonials on a single page or randomly have them show throughout any page.
 
@@ -16,6 +18,6 @@
 
 * "Music":http://github.com/unixcharles/refinerycms-music by "Charles Barbier":http://charlesbarbier.com - allows you to manage a music section, useful for band website.
 
-* "Messages":http://github.com/parndt/refinerycms-messages by "Philip Arndt":http://www.resolvedigital.co.nz - allows you to simply add and link to audio or video messages produced by your company by hooking into Refinery CMS' files capability.
+* "Messages":http://github.com/parndt/refinerycms-messages by "Philip Arndt":http://www.resolvedigital.com - allows you to simply add and link to audio or video messages produced by your company by hooking into Refinery CMS' files capability.
 
 * "Podcasts":http://github.com/djones/refinerycms-podcast by "David Jones":http://d-jones.com - allows you to manage podcasts on your website and provide iTunes with a compatible feed so you can publish your podcasts directly to iTunes.
