@@ -14,13 +14,12 @@ Then, just run bundle install. If Bundler keeps installing activerecord-jdbcsqli
 ## Working
 
 Specs all pass:
-Finished in 5.21 seconds
-31 examples, 0 failures, 1 pending
+    Finished in 5.21 seconds
+    31 examples, 0 failures, 1 pending
 
 ## Not working
 
-Some features fail:
-
-57 scenarios (5 failed, 52 passed)
-426 steps (5 failed, 22 skipped, 399 passed)
-0m47.332s
+Some features fail (all from images due to rmagick4j):
+    57 scenarios (5 failed, 52 passed)
+    426 steps (5 failed, 22 skipped, 399 passed)
+    0m47.332s
