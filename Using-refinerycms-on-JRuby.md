@@ -1,6 +1,6 @@
 **EXPERIMENTAL FEATURE**
 
-h1. How To
+## How To
 
 You must be using jruby 1.6.0 which is unreleased. Therefore, install it with rvm:
     rvm install jruby-head
@@ -11,13 +11,13 @@ Then, just run bundle install. If Bundler keeps installing activerecord-jdbcsqli
     rm Gemfile.lock
     jruby -S bundle install
 
-h1. Working
+## Working
 
 Specs all pass:
 Finished in 5.21 seconds
 31 examples, 0 failures, 1 pending
 
-h1. Not working
+## Not working
 
 Some features fail:
 
