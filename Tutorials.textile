@@ -1,3 +1,0 @@
-Tutorials are now hosted at [[http://tutorials.refinerycms.org]]
-
-Please go there to view and add your own.
