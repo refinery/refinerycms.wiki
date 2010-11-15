@@ -1,4 +1,4 @@
-> I keep getting @Could not load the bundler gem. Install it with `gem install bundler`.@ even though bundler is installed?
+> I keep getting __Could not load the bundler gem. Install it with `gem install bundler`.__ even though bundler is installed?
 
 Two reasons for this:
 a) you have the incorrect gem path
