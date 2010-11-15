@@ -12,7 +12,6 @@ And when we say easy, we mean it.
 
 ## Table of Contents
 
-#### Lists
 * **[[Engines]]** - Incomplete list of 3rd party engines
 * **[[Themes]]** - Incomplete list of 3rd party themes
 * **[[Example Site Showcase]]** - Add your site here!
