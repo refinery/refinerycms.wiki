@@ -1,3 +1,5 @@
+## Refinery CMS
+
 ### Refinery is the easiest way to build great websites. 
 
 And when we say easy, we mean it.
@@ -8,22 +10,12 @@ And when we say easy, we mean it.
 * Light weight.
 * Modular and extendable.
 
-### Overview Site
+## Table of Contents
 
-[[http://refinerycms.com]] (includes screencast)
+## External Links
 
-### Tutorial Site
-
-[[http://tutorials.refinerycms.org]]
-
-### Google Groups
-
-[[http://group.refinerycms.org]]
-
-### API/Developer Documentation
-
-[[http://api.refinerycms.org]]
-
-### Code
-
-[[http://github.com/resolve/refinerycms]]
+* **[[http://refinerycms.com]]** - Overview Site (includes screencast)
+* **[[http://tutorials.refinerycms.org]]** - Tutorial Site (great starting point)
+* **[[http://group.refinerycms.org]]** - Google Group
+* **[[http://api.refinerycms.org]]** - API/Developer Documentation
+* **[[http://github.com/resolve/refinerycms]]** - Code
