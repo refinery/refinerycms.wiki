@@ -10,6 +10,18 @@ And when we say easy, we mean it.
 * Light weight.
 * Modular and extendable.
 
+## Getting Started
+
+Here's how to begin your refinerycms experience!
+
+#### Users
+
+First of all, read through the [[Readme|https://github.com/resolve/refinerycms#readme]]. Then, go to the [[Tutorial Site|http://tutorials.refinerycms.org]] for your next steps such as how to install and how to get help.
+
+#### Developers
+
+Check out the [[Getting Started with Development]] page. We appreciate all contributions, large or small!
+
 ## Table of Contents
 
 * **[[Engines]]** - Incomplete list of 3rd party engines (used to be called plugins)
