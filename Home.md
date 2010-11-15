@@ -20,7 +20,7 @@ First of all, read through the [[Readme|https://github.com/resolve/refinerycms#r
 
 #### Developers
 
-Check out the [[Getting Started with Development]] page. We appreciate all contributions, large or small!
+Check out the [[Begin Developing]] page. We appreciate all contributions, large or small!
 
 ## Table of Contents
 
@@ -30,6 +30,7 @@ Check out the [[Getting Started with Development]] page. We appreciate all contr
 * **[[Frequently Asked Questions]]** - Find your answer here, or on the tutorials site
 
 #### Development
+* **[[Begin Developing]]** - Learn how to improve refinerycms even more
 * **[[To Do]]** - Start here, or look at the issues if you want to help out
 * **[[Suggestions]]** - If you don't have time to contribute, add your ideas here
 * **[[JRuby]]** - Special instructions to install refinerycms on JRuby
