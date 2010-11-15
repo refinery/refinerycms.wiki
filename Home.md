@@ -1,4 +1,4 @@
-## Refinery CMS
+# Refinery CMS
 
 ### Refinery is the easiest way to build great websites. 
 
@@ -11,6 +11,20 @@ And when we say easy, we mean it.
 * Modular and extendable.
 
 ## Table of Contents
+
+#### Lists
+* **[[Engines]]** - Incomplete list of 3rd party engines
+* **[[Themes]]** - Incomplete list of 3rd party themes
+* **[[Example Site Showcase]]** - Add your site here!
+* **[[Frequently Asked Questions]]** - Find your answer here, or on the tutorials site
+
+#### Development
+* **[[To Do]]** - Start here, or look at the issues if you want to help out
+* **[[Suggestions]]** - If you don't have time to contribute, add your ideas here
+* **[[JRuby]]** - Special instructions to install refinerycms on JRuby
+
+#### Other
+* **[[Refinery CMS Logos]]** - Use these high quality logos to promote refinery
 
 ## External Links
 
