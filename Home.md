@@ -12,7 +12,7 @@ And when we say easy, we mean it.
 
 ## Getting Started
 
-Here's how to begin your refinerycms experience!
+Here's how to begin your refinerycms experience.
 
 #### Users
 
