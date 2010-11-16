@@ -1,46 +1,19 @@
-# How to Get Started Developing for Refinery
+# Get Started Developing for Refinery
 
 ## Setup
 
-### In your browser
-login to http://github.com
-go to http://github.com/resolve/refinerycms
-if you have a fork already, delete it (if you're not going to loose work. This makes it much easier for us to integrate your changes back in)
-click on fork
+Go here [[http://tutorials.refinerycms.org/tutorials/how-to-contribute-to-refinery-development]] if you need help getting the source checked out.
 
-### In terminal
-git clone git@github.com:USERNAME/refinerycms.git refinerycms
-cd refinerycms
-gem install bundler --pre
-bundle install
-cp config/database.yml.sqlite3 config/database.yml
-rake db:create
-rake db:schema:load
-rake db:migrate
-rake db:seed
-rails server
+## Frequently Asked Questions
 
-### In your browser
-go to http://localhost:3000
+**Where are all the files? There's practically nothing in the app/ folder!**
 
-## I found an issue. Where to a file it?
+RefineryCMS is arranged into a series of engines. The core engines are located in vendor/refinerycms. Most likely what you're looking for can be found there.
 
-add it to http://github.com/resolve/refinerycms/issues - as much detail as possible :-)
+**Do I need to generate an app with the gem every time I make a change to test it?**
 
-## Pulling in the latest rails3 branch changes
+Nope! Through some magical trickery the repository itself is almost exactly the same as what would be generated from the gem. Therefore, you can run rails server and test your changes in place.
 
-git remote add -f resolve git://github.com/resolve/refinerycms.git
-git pull resolve master
+**What are the differences between what's generated from the gem and what's in the repository?**
 
-## Contributing a fix
-
-git add path/to/files/changed
-git commit -m "your fix"
-
-Note: if you've filed an issue on github add "Closes GH-999" (replace 999 with your issue number) to your commit message and it will automatically link and check it off.
-
-git push origin master
-
-Now to go http://github.com/resolve/refinerycms and click "Pull Request". Type a nice message and send the request.
-
-We'll merge it in if it's all good.
+The only differences are that the repository contains some extra files for generating the gemspec, running tests, etc. Also, instead of loading the engines from rubygems, it gets them locally due to this line in the Gemfile: `gem 'refinerycms',              :path => '.'`
