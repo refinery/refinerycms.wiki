@@ -7,6 +7,16 @@
 * Add Cucumber for the whole of Refinery
 * Add RSpec for the whole of Refinery
 
+### Documentation
+
+* Some areas of the docs are old or unclear, if you see something wrong then fix it
+* Docs are also very fragmented, lots of different locations to find them
+
+### Internet Explorer Support
+
+* Main problem is wymeditor
+* Aiming to support IE7+
+
 ### I18n support
 
 * Check all the views for missing translations
