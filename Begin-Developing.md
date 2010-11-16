@@ -17,3 +17,10 @@ Nope! Through some magical trickery the repository itself is almost exactly the 
 **What are the differences between what's generated from the gem and what's in the repository?**
 
 The only differences are that the repository contains some extra files for generating the gemspec, running tests, etc. Also, instead of loading the engines from rubygems, it gets them locally due to this line in the Gemfile: `gem 'refinerycms',              :path => '.'`
+
+**Is anyone available to help me with my contribution?**
+
+Absolutely! This is the reason we have so many contributors, we love any help that people can provide. We even taught a contributor git from scratch, and now he's on the core team. The two best places to get help are the IRC channel and the Google Group:
+
+* **#refinerycms on freenode.net** - IRC Channel. There is usually a core member there all day during the week and at least someone who can help on evenings and weekends.
+* **[[group.refinerycms.org]]** - Google Group
