@@ -14,7 +14,7 @@
 
 ### Internet Explorer Support
 
-* Main problem is wymeditor
+* Main problem is wymeditor (works now in IE7)
 * Aiming to support IE7+
 
 ### I18n support
