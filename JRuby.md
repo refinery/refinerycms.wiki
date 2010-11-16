@@ -14,3 +14,5 @@ Then, just run bundle install. If Bundler keeps installing activerecord-jdbcsqli
 ## Working and Tested
 
 After the switch away from RMagick for dragonfly, everything appears to be working! Plus, all the features and specs pass. Try it out for yourself.
+
+Test output isn't coloured though, which is weird.
