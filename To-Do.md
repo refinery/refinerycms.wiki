@@ -26,4 +26,5 @@
 
 ## Organize a party and media for 1.0 release
 
+* The Resolve Digital team will be going curling.
 * Looking forward to this the most.
