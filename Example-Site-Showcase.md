@@ -64,3 +64,5 @@ If you've got a site live using Refinery CMS add it to the list to show others w
 * [OnTask Rehab](http://ontask.ca)
 * [Living Sky Web](http://livingskyweb.ca)
 * [El Arbol Restaurant](http://elarbolrestaurant.com) - Austin, TX
+* [Stips](http://stips.se/)
+* [Scandicjobs](http://www.scandicjobs.com/)
