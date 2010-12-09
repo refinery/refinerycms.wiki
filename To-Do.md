@@ -10,7 +10,6 @@
 ### Documentation
 
 * Some areas of the docs are old or unclear, if you see something wrong then fix it
-* Docs are also very fragmented, lots of different locations to find them
 
 ### Internet Explorer Support
 
