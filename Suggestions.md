@@ -19,3 +19,5 @@ Ability to Turn off Inquiry Spam Filter, I keep getting tons of false positives 
 Allow User to change their own login, without requiring access to the Users plugin. [stevenheidel]
 
 Core is too big, split into Base and Core. [stevenheidel]
+
+Version Control for documents, track user who changed content. [rvalente]
