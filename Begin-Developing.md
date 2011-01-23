@@ -8,7 +8,7 @@ Go here [[http://tutorials.refinerycms.org/tutorials/how-to-contribute-to-refine
 
 **Where are all the files? There's practically nothing in the app/ folder!**
 
-RefineryCMS is arranged into a series of engines. The core engines are located in vendor/refinerycms. Most likely what you're looking for can be found there.
+RefineryCMS is arranged into a series of engines. Most likely what you're looking for can be found in another directory.
 
 **Do I need to generate an app with the gem every time I make a change to test it?**
 
