@@ -27,11 +27,11 @@ Check out the [[Begin Developing]] page. We appreciate all contributions, large 
 * **[[Engines]]** - Incomplete list of 3rd party engines (used to be called plugins)
 * **[[Themes]]** - Incomplete list of 3rd party themes
 * **[[Example Site Showcase]]** - Add your site here!
-* **[[Frequently Asked Questions]]** - Find your answer here, or on the tutorials site
+* **[[Frequently Asked Questions]]** - Find your answer here or ask a question here
 
 #### Development
 * **[[Begin Developing]]** - Learn how to improve refinerycms even more
-* **[[To Do]]** - Start here, or look at the issues if you want to help out
+* **[[Roadmap]]** - Get inspiration here, or look at the issues if you want to help out
 * **[[Suggestions]]** - If you don't have time to contribute, add your ideas here
 * **[[JRuby]]** - Special instructions to install refinerycms on JRuby
 
@@ -40,8 +40,8 @@ Check out the [[Begin Developing]] page. We appreciate all contributions, large 
 
 ## External Links
 
-* **[[http://refinerycms.com]]** - Overview Site (includes screencast)
-* **[[http://tutorials.refinerycms.org]]** - Tutorial Site (great starting point)
+* **[[http://refinerycms.com]]** - Overview Site
+* **[[http://refinerycms.com/guides]]** - Guides (great starting point)
 * **[[http://group.refinerycms.org]]** - Google Group
 * **[[http://api.refinerycms.org]]** - API/Developer Documentation
 * **[[http://github.com/resolve/refinerycms]]** - Code
