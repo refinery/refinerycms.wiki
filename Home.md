@@ -16,7 +16,7 @@ Here's how to begin your refinerycms experience.
 
 #### Users
 
-First of all, read through the [[Readme|https://github.com/resolve/refinerycms#readme]]. Then, go to the [[Guides Site|http://refinerycms.com/guides] for your next steps such as how to install and how to get help.
+First of all, read through the [[Readme|https://github.com/resolve/refinerycms#readme]]. Then, go to the [[Guides Site|http://refinerycms.com/guides]] for your next steps such as how to install and how to get help.
 
 #### Developers
 
