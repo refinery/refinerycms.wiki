@@ -2,6 +2,7 @@
 
 * Feature freeze
 * Going for stability
+* Mobile-like interface API
 
 ### 1.1
 
