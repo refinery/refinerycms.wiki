@@ -5,7 +5,7 @@
 
 ### 1.1
 
-* Switch from wymeditor to something else (research required)
+* Allow the use of different editors than just WYMeditor (research required)
 * Settings on each engine page instead of altogether
 
 ### 1.2
