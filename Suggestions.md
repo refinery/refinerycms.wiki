@@ -21,3 +21,5 @@ Allow User to change their own login, without requiring access to the Users plug
 Core is too big, split into Base and Core. [stevenheidel]
 
 Version Control for documents, track user who changed content. [rvalente]
+
+Menu API. [parndt] [Reference](https://groups.google.com/forum/#!topic/refinery-cms/PzjXXVUCnwY)
