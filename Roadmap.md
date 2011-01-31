@@ -2,6 +2,7 @@
 
 * Feature freeze
 * Going for stability
+* Command line interface
 
 ### 1.1
 
