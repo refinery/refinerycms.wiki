@@ -6,7 +6,7 @@
 ### 1.1
 
 * Testable command line interface (CLI)
-* Allow the use of different editors than just WYMeditor ([Josef](https://github.com/simi) working on it required)
+* Allow the use of different editors than just WYMeditor ([Josef](https://github.com/simi) working on it)
 * Revised UI
 
 ### 1.2
