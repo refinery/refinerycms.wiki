@@ -6,11 +6,11 @@
 
 * [[Blog|http://github.com/resolve/refinerycms-blog]] by [[Resolve Digital|http://www.resolvedigital.com]] - A simple and beautifully made blog engine for Refinery CMS. It supports posts, comments, tags and categories. Comment moderation can be enabled.
 
-* [[Calendar / Events|http://github.com/resolve/refinerycms-calendar]] by [[Joe Sak|http://www.github.com/joemsak]] & [[Neoteric Design, Inc.|http://www.neotericdesign.com]] - Events listing engine with featured events, categories, RSS, facebook & twitter sharing and archives.
-
 * [[Site Search|http://github.com/resolve/refinerycms-search]] by [[Resolve Digital|http://www.resolvedigital.com]] - basic site search that allows you to search over not just pages but anything in your site.
 
 * [[Page Images|http://github.com/resolve/refinerycms-page-images]] by [[Resolve Digital|http://www.resolvedigital.com]] - adds a new "Images" tab when editing a page so you can associate one or more images with any page. This then allows you to go @page.images on the front end view and create quick image galleries or slideshows.
+
+* [[Calendar / Events|http://github.com/resolve/refinerycms-calendar]] by [[Joe Sak|http://www.github.com/joemsak]] & [[Neoteric Design, Inc.|http://www.neotericdesign.com]] - Events listing engine with featured events, categories, RSS, facebook & twitter sharing and archives.
 
 * [[Testimonials|http://github.com/tsdbrown/refinery_testimonials]] by [[Luke Brown|http://www.tsdbrown.com]] - allows you to display testimonials on a single page or randomly have them show throughout any page.
 
