@@ -4,7 +4,9 @@
 
 * [[Portfolio|http://github.com/resolve/refinerycms-portfolio]] by [[Resolve Digital|http://www.resolvedigital.com]] - allows you to have collections of images with thumbnails etc. We find it useful for artists, architects and other professionals who need to showcase their work.
 
-* [[Blog|http://github.com/resolve/refinerycms-blog]] by [[Resolve Digital|http://www.resolvedigital.com]] - A simple and beautifully made blog engine for Refinery CMS. It supports posts, comments and categories. Comment moderation can be enabled.
+* [[Blog|http://github.com/resolve/refinerycms-blog]] by [[Resolve Digital|http://www.resolvedigital.com]] - A simple and beautifully made blog engine for Refinery CMS. It supports posts, comments, tags and categories. Comment moderation can be enabled.
+
+* [[Calendar / Events|http://github.com/resolve/refinerycms-calendar]] by [[Joe Sak|http://www.github.com/joemsak]] & [[Neoteric Design, Inc.|http://www.neotericdesign.com]] - Events listing engine with featured events, categories, RSS, facebook & twitter sharing and archives.
 
 * [[Site Search|http://github.com/resolve/refinerycms-search]] by [[Resolve Digital|http://www.resolvedigital.com]] - basic site search that allows you to search over not just pages but anything in your site.
 
