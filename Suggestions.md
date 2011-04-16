@@ -1,5 +1,7 @@
 (Add your ideas here)
 
+Be WYSIWYG-editor-agnostic. (Detach Wymeditor into a gem.) [jistr]
+
 Integrate jquerymobile for mobile web surfing. [tiendung]
 
 A one-click 'save and insert' on the image picker. [stevenheidel]
