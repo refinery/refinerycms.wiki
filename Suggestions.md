@@ -1,5 +1,7 @@
 (Add your ideas here)
 
+Multiple uploader for images and resources (eg. http://www.plupload.com/). [keram]
+
 Be WYSIWYG-editor-agnostic. (Detach Wymeditor into a gem.) [jistr]
 
 Integrate jquerymobile for mobile web surfing. [tiendung]
