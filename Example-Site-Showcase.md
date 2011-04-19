@@ -39,7 +39,7 @@ If you've got a site live using Refinery CMS add it to the list to show others w
 * [DCC Architects](http://dccarchitects.com/)
 * [Spark Program](http://www.sparkprogram.org/)
 * [Beals Alliance](http://www.bealsalliance.com/)
-* [8020world Management Consulting](http://8020world.com/)
+* [8020world Management Consulting](http://8020world.com/) - the "Case Study" section shows Refinery + MIT Simile in action
 * [Visual Thinking Strategies](http://www.vtshome.org/)
 * [Soda Foundation](http://www.sodafoundation.org/)
 * [New Door Ventures](http://www.newdoor.org/)
