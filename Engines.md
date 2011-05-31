@@ -25,3 +25,5 @@
 * [[Podcasts|http://github.com/djones/refinerycms-podcast]] by [[David Jones|http://d-jones.com]] - allows you to manage podcasts on your website and provide iTunes with a compatible feed so you can publish your podcasts directly to iTunes.
 
 * [[Snippets|https://github.com/keram/refinerycms-snippets]] by [[Marek|http://keram.name/]] - allows you to manage snippets on your admin, which are piece of pages that could be reused on other pages. A good example will be a sidebar, you can create a snippet for the sidebar and then included it on different pages.
+
+* [[Copywriting|http://github.com/unixcharles/refinerycms-copywriting]] by [[Charles Barbier|http://charlesbarbier.com]] - allows you to manage copywriting of strings in your views, application wide or per pages with i18n.
