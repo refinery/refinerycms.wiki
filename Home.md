@@ -24,8 +24,8 @@ Check out the [[Begin Developing]] page. We appreciate all contributions, large 
 
 ## Table of Contents
 
-* **[[Engines]]** - Incomplete list of 3rd party engines (used to be called plugins)
-* **[[Example Site Showcase]]** - Add your site here!
+* **[[Engines]]** - 3rd party engines, add yours here!
+* **[[Example Site Showcase]]** - Some sites running on Refinery, add your work here!
 * **[[Refinery CMS Logos]]** - Use these high quality logos to promote refinery
 
 #### Development
