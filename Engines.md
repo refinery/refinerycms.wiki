@@ -1,5 +1,3 @@
-* [[Theming|http://github.com/resolve/refinerycms-theming]] by [[Resolve Digital|http://www.resolvedigital.com]] - Allows you to package all your views, stylesheets, javascripts and images into a theme that sits under app_root/themes/. This is good if you want to reuse your theme in another Refinery project __(originally part of refinery core, now optional)__
-
 * [[News|http://github.com/resolve/refinerycms-news]] by [[Resolve Digital|http://www.resolvedigital.com]] - allows you to post updates to the news section of your website. __(originally part of refinery core, now optional)__
 
 * [[Portfolio|http://github.com/resolve/refinerycms-portfolio]] by [[Resolve Digital|http://www.resolvedigital.com]] - allows you to have collections of images with thumbnails etc. We find it useful for artists, architects and other professionals who need to showcase their work.
