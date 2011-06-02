@@ -1,4 +1,8 @@
+Is your engine really great and compatible with the latest version of Refinery? Would you like it to be listed on [[http://refinerycms.com/engines]]? Send [[stevenheidel|github.com/stevenheidel]] a message on Github.
+
 * [[News|http://github.com/resolve/refinerycms-news]] by [[Resolve Digital|http://www.resolvedigital.com]] - allows you to post updates to the news section of your website. __(originally part of refinery core, now optional)__
+
+* [[Inquiries|http://github.com/resolve/refinerycms-inquiries]] by [[Resolve Digital|http://www.resolvedigital.com]] - add a simple contact form to Refinery that notifies you and the customer when an inquiry is made. __(originally part of refinery core, now optional)__
 
 * [[Portfolio|http://github.com/resolve/refinerycms-portfolio]] by [[Resolve Digital|http://www.resolvedigital.com]] - allows you to have collections of images with thumbnails etc. We find it useful for artists, architects and other professionals who need to showcase their work.
 
