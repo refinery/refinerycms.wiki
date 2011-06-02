@@ -1,4 +1,4 @@
-Is your engine really great and compatible with the latest version of Refinery? Would you like it to be listed on [[http://refinerycms.com/engines]]? Send [[stevenheidel|github.com/stevenheidel]] a message on Github.
+Is your engine really great and compatible with the latest version of Refinery? Would you like it to be listed on [[http://refinerycms.com/engines]]? Send [[stevenheidel|http://github.com/stevenheidel]] a message on Github.
 
 * [[News|http://github.com/resolve/refinerycms-news]] by [[Resolve Digital|http://www.resolvedigital.com]] - allows you to post updates to the news section of your website. __(originally part of refinery core, now optional)__
 
