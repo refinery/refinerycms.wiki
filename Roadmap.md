@@ -1,8 +1,3 @@
-### 1.0
-
-* Feature freeze
-* Going for stability
-
 ### 1.1
 
 * Rails 3.1 support
