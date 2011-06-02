@@ -2,7 +2,7 @@
 
 ### Refinery is the easiest way to build great websites. 
 
-And when we say easy, we mean it.
+Here is what sets Refinery apart from the others (our guiding principles):
 
 * 100% free and open source.
 * Super simple and easy to use.
@@ -14,19 +14,19 @@ And when we say easy, we mean it.
 
 Here's how to begin your refinerycms experience.
 
-#### Users
+### Website Creators
 
 Start by reading through the [[Getting Started with Refinery|http://refinerycms.com/guides/getting-started-with-refinery]] guide.
 
-#### Developers
-
-Check out the [[Begin Developing]] page. We appreciate all contributions, large or small!
-
-## Table of Contents
+#### Resources
 
 * **[[Engines]]** - 3rd party engines, add yours here!
 * **[[Example Site Showcase]]** - Some sites running on Refinery, add your work here!
 * **[[Refinery CMS Logos]]** - Use these high quality logos to promote refinery
+
+### Developers
+
+Check out the [[Begin Developing]] page. We appreciate all contributions, large or small!
 
 #### Development
 
