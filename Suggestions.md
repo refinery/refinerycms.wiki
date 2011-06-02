@@ -8,8 +8,6 @@ Integrate jquerymobile for mobile web surfing. [tiendung]
 
 A one-click 'save and insert' on the image picker. [stevenheidel]
 
-Package Refinery as multiple gems. [myabc]
-
 Add a dashboard feed so you know when your site has been updated. [stevenheidel]
 
 Show the user who made the change on the dashboard list. [stevenheidel]
