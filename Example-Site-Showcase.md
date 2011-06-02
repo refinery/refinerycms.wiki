@@ -1,5 +1,7 @@
 If you've got a site live using Refinery CMS add it to the list to show others what you can do with Refinery.
 
+If your site is really great and you'd like it to be featured on [[http://refinerycms.com/showcase]] then send [[stevenheidel|github.com/stevenheidel]] a message on Github.
+
 * [Bolivian Express](http://www.bolivianexpress.org/) - Bolivia's biggest English language publication.
 * [Advantage Gate Products](http://advantagegateproducts.com/) - good example of the portfolio plugin under "Image Gallery"
 * [SF Advertiser](http://www.sfadvertiser.com/) - full custom web app with Refinery
