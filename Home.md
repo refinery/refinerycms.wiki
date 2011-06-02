@@ -25,18 +25,14 @@ Check out the [[Begin Developing]] page. We appreciate all contributions, large 
 ## Table of Contents
 
 * **[[Engines]]** - Incomplete list of 3rd party engines (used to be called plugins)
-* **[[Themes]]** - Incomplete list of 3rd party themes
 * **[[Example Site Showcase]]** - Add your site here!
-* **[[Frequently Asked Questions]]** - Find your answer here or ask a question here
+* **[[Refinery CMS Logos]]** - Use these high quality logos to promote refinery
 
 #### Development
+
 * **[[Begin Developing]]** - Learn how to improve refinerycms even more
 * **[[Roadmap]]** - Get inspiration here, or look at the issues if you want to help out
 * **[[Suggestions]]** - If you don't have time to contribute, add your ideas here
-* **[[JRuby]]** - Special instructions to install refinerycms on JRuby
-
-#### Other
-* **[[Refinery CMS Logos]]** - Use these high quality logos to promote refinery
 
 ## External Links
 
