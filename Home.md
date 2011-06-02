@@ -5,10 +5,10 @@
 Here is what sets Refinery apart from the others (our guiding principles):
 
 * 100% free and open source.
-* Super simple and easy to use.
+* Super simple and easy to use for your users.
 * Slick, clean user interface.
-* Light weight.
-* Modular and extendable.
+* Modular and extendable with custom engines.
+* It's just Rails, no need to learn anything special.
 
 ## Getting Started
 
