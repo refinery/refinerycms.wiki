@@ -9,6 +9,7 @@ Here is what sets Refinery apart from the others (our guiding principles):
 * Slick, clean user interface.
 * Modular and extendable with custom engines.
 * It's just Rails, no need to learn anything special.
+* Developers don't use UI, and Users don't want to learn code, so keep the two separate.
 
 ## Getting Started
 
