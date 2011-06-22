@@ -28,7 +28,7 @@ Now we can run all tests, refinerycms and engine tests
 
 Also you can use tags, e.g:
 
-    rake cucumber --tags @my_engine
+   cucumber --tags @my_engine
 
 ## Run only rspec
 
