@@ -1,7 +1,9 @@
+( Items in _italics_ are done )
+
 ### 2.0
 
-* Rails 3.1 support
-* Fully namespaced
+* _Rails 3.1 support_
+* _Fully namespaced_
 * Revised UI
 * Better APIs
 * Better interface helper functions
