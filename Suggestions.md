@@ -25,3 +25,5 @@ Core is too big, split into Base and Core. [stevenheidel]
 Version Control for documents, track user who changed content. [rvalente]
 
 Menu API. [parndt] [Reference](https://groups.google.com/forum/#!topic/refinery-cms/PzjXXVUCnwY)
+
+"New Page Parts" should be a drop-down/checkbox or something with a yes or no answer seeing as it is a boolean option.  [gogogarrett]
