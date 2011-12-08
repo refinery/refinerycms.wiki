@@ -1,11 +1,12 @@
 ( Items in _italics_ are done )
+( Items in _**italics and bold**_ are in progress )
 
 ### 2.0
 
 * _Rails 3.1 support_
 * _Fully namespaced_
 * _Testable command line interface (CLI)_
-* _Settings for each engine instead of all lumped together in the setting section._
+* _**Settings for each engine instead of all lumped together in the setting section.**_
 * Better APIs
 
 ### 2.1
