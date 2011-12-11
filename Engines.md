@@ -29,3 +29,5 @@ Is your engine really great and compatible with the latest version of Refinery? 
 * [[Snippets|https://github.com/keram/refinerycms-snippets]] by [[Marek|http://keram.name/]] - allows you to manage snippets on your admin, which are piece of pages that could be reused on other pages. A good example will be a sidebar, you can create a snippet for the sidebar and then included it on different pages.
 
 * [[Copywriting|http://github.com/unixcharles/refinerycms-copywriting]] by [[Charles Barbier|http://charlesbarbier.com]] - allows you to manage copywriting of strings in your views, application wide or per pages with i18n.
+
+* [[Project portfolio|http://github.com/ashrafuzzaman/refinerycms-project-portfolios]] by [[A.K.M. Ashrafuzzaman|http://www.ashrafuzzaman.com]] - Allows you to create a project portfolio with tagging. Here is a [[demo|http://http://www.ashrafuzzaman.com/project_portfolios]].
