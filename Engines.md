@@ -30,4 +30,4 @@ Is your engine really great and compatible with the latest version of Refinery? 
 
 * [[Copywriting|http://github.com/unixcharles/refinerycms-copywriting]] by [[Charles Barbier|http://charlesbarbier.com]] - allows you to manage copywriting of strings in your views, application wide or per pages with i18n.
 
-* [[Project portfolio|http://github.com/ashrafuzzaman/refinerycms-project-portfolios]] by [[A.K.M. Ashrafuzzaman|http://www.ashrafuzzaman.com]] - Allows you to create a project portfolio with tagging. Here is a [[demo|http://http://www.ashrafuzzaman.com/project_portfolios]].
+* [[Project portfolio|http://github.com/ashrafuzzaman/refinerycms-project-portfolios]] by [[A.K.M. Ashrafuzzaman|http://www.ashrafuzzaman.com]] - Allows you to create a project portfolio with tagging. Here is a [[demo|http://www.ashrafuzzaman.com/project_portfolios]].
