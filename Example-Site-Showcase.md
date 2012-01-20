@@ -2,8 +2,12 @@ If you've got a site live using Refinery CMS add it to the list to show others w
 
 If your site is really great and you'd like it to be featured on [[http://refinerycms.com/showcase]] then send [[stevenheidel|http://github.com/stevenheidel]] a message on Github.
 
+* [Pet ResQ 911](http://PetResQ911.org/) - A non-profit Animal Rescue in Tennessee. "A Public Security Force For Companion Animals" 
+
 * [Bolivian Express](http://www.bolivianexpress.org/) - Bolivia's biggest English language publication.
+
 * [Advantage Gate Products](http://advantagegateproducts.com/) - good example of the portfolio plugin under "Image Gallery"
+
 * [SF Advertiser](http://www.sfadvertiser.com/) - full custom web app with Refinery
 * [EPI](http://epi.com/) - site that maintains a lot of information
 * [Dog-Wa](http://dog-wa.com/) - has ecommerce support (using a Resolve Digital engine)
