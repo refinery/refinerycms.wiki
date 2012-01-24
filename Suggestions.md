@@ -27,3 +27,10 @@ Version Control for documents, track user who changed content. [rvalente]
 Menu API. [parndt] [Reference](https://groups.google.com/forum/#!topic/refinery-cms/PzjXXVUCnwY)
 
 "New Page Parts" should be a drop-down/checkbox or something with a yes or no answer seeing as it is a boolean option.  [gogogarrett]
+
+## [simi] ideas
+
+1. Add delete specific translation button for single page
+2. Add core config for registering custom javascripts and stylesheets for backend (like ActiveAdmin, but better or same :))
+3. Generate refinery initializers into config/initializers/refinery instead of usig refinery_ prefix for each initializer
+4. Add --i18n parameter for engine generator
