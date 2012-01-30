@@ -32,6 +32,6 @@ Menu API. [parndt] [Reference](https://groups.google.com/forum/#!topic/refinery-
 
 1. Add delete specific translation button for single page
 2. Add core config for registering custom javascripts and stylesheets for backend (like ActiveAdmin, but better or same :))
-3. Generate refinery initializers into config/initializers/refinery instead of usig refinery_ prefix for each initializer
+3. **Generate refinery initializers into config/initializers/refinery instead of usig refinery_ prefix for each initializer**
 4. Add --i18n parameter for engine generator
 5. Add --no-frontend parameter for engine generator
