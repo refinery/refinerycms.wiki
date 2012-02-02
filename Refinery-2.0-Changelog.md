@@ -1,6 +1,8 @@
-# Major Changes
+# Refinery 2.0 Changelog
 
-## Settings are now customized in the `config/initializers/refinery` directory, not in the admin back-end.
+## Major Changes
+
+### Settings are now customized in the `config/initializers/refinery` directory, not in the admin back-end.
 
 All settings inside your Refinery application are now kept inside `config/initializers/refinery`. They're copied there when you generate your engine. 
 
@@ -16,6 +18,6 @@ Secondly, the file that is interpreted when generating the engine is kept inside
 
 Settings are no longer referred to as `RefinerySetting`, but as `Refinery::<Engine>.value`.
 
-## Namespacing has changed!
+### Namespacing has changed!
 
 Now `Refinery::<Engine>::(Admin::)?Model`.
