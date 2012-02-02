@@ -14,6 +14,8 @@ Secondly, the file that is interpreted when generating the engine is kept inside
 
 `lib/generators/refinery/<engine_name>/templates/config/initializers/<engine_name>.rb.erb`
 
+Settings are no longer referred to as `RefinerySetting`, but as `Refinery::<Engine>.value`.
+
 ## Namespacing has changed!
 
 Now `Refinery::<Engine>::(Admin::)?Model`.
