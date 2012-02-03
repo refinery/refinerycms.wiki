@@ -2,6 +2,12 @@
 
 ## Major Changes
 
+### Engines are now generated in a different format.
+
+Now, use:
+
+`rails generate refinery:engine <model_name> field:type field:type field:type --engine=<engine_name>`
+
 ### Settings are now customized in the `config/initializers/refinery` directory, not in the admin back-end.
 
 All settings inside your Refinery application are now kept inside `config/initializers/refinery`. They're copied there when you generate your engine. 
