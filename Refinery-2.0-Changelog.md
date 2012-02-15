@@ -27,3 +27,5 @@ Settings are no longer referred to as `RefinerySetting`, but as `Refinery::<Engi
 ### Namespacing has changed!
 
 Now `Refinery::<Engine>::(Admin::)?Model`.
+
+### You must run `rake db:seed` when installing an engine!
