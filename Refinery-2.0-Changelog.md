@@ -1,6 +1,27 @@
 # Refinery 2.0 Changelog
 
-## Major Changes
+## Workflow
+
+### You must run `rake db:seed` when installing an engine!
+
+Engines no longer seed by default. The proper workflow to create an engine is now:
+
+```
+# Add engine to your Gemfile
+rails g refinery:<your_engine>
+rake db:migrate
+rake db:seed
+```
+
+-----
+
+### Settings are now customized in the `config/initializers/refinery` directory, not in the admin back-end.
+
+All settings inside your Refinery application are now kept inside `config/initializers/refinery`. They're copied there when you generate your engine. 
+
+-----
+
+## Engines
 
 ### Engines are now generated in a different format.
 
@@ -8,24 +29,18 @@ Now, use:
 
 `rails generate refinery:engine <model_name> field:type field:type field:type --engine=<engine_name>`
 
-### Settings are now customized in the `config/initializers/refinery` directory, not in the admin back-end.
+-----
 
-All settings inside your Refinery application are now kept inside `config/initializers/refinery`. They're copied there when you generate your engine. 
+### Settings are no longer handled by RefinerySetting
 
-Internally, they are handled inside engines in two separate files. 
+Settings are no longer referred to as `RefinerySetting`, but as `Refinery::<Engine>.value`. For example, inside an engine named `Portfolio`, you might refer to `Refinery::Portfolio.approximate_ascii_for_i18n`.
 
-First, default values are declared inside 
+Internally, they are handled inside engines in two separate files. First, default values are declared inside `lib/refinery/<engine_name>/configuration.rb` Secondly, the file that is interpreted when generating the engine is kept inside `lib/generators/refinery/<engine_name>/templates/config/initializers/<engine_name>.rb.erb`. You can see an example of the configuration file [here](https://github.com/resolve/refinerycms/blob/master/pages/lib/refinery/pages/configuration.rb), and you can see an example of the generator file [here](https://github.com/resolve/refinerycms/blob/master/pages/lib/generators/refinery/pages/templates/config/initializers/refinery/pages.rb.erb)
 
-`lib/refinery/<engine_name>/configuration.rb`
+-----
 
-Secondly, the file that is interpreted when generating the engine is kept inside 
+### Namespacing for core engines has changed.
 
-`lib/generators/refinery/<engine_name>/templates/config/initializers/<engine_name>.rb.erb`
+Now `Refinery::<Engine>::(Admin::)?(Model || Controller)` — for example, `Refinery::Blog::Post` or `Refinery::Blog::Admin::PostsController`.
 
-Settings are no longer referred to as `RefinerySetting`, but as `Refinery::<Engine>.value`.
-
-### Namespacing has changed!
-
-Now `Refinery::<Engine>::(Admin::)?Model`.
-
-### You must run `rake db:seed` when installing an engine!
+-----
