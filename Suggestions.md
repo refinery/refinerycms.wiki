@@ -28,9 +28,9 @@ Menu API. [parndt] [Reference](https://groups.google.com/forum/#!topic/refinery-
 
 "New Page Parts" should be a drop-down/checkbox or something with a yes or no answer seeing as it is a boolean option.  [gogogarrett]
 
-Add table edit ability for editor
+Add table edit ability for editor [kalabiyau]
 
-Add custom setting param to hash cache filenames https://github.com/resolve/refinerycms/issues/1322 
+Add custom setting param to hash cache filenames [kalabiyau] https://github.com/resolve/refinerycms/issues/1322 
 
 ## [simi] ideas - bold = done
 
