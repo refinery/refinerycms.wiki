@@ -19,6 +19,10 @@ rake db:seed
 
 All settings inside your Refinery application are now kept inside `config/initializers/refinery`. They're copied there when you generate your engine. 
 
+### The Settings engine is no longer included as part of Refinery Core
+
+Now as an installable engine located [here](https://github.com/parndt/refinerycms-settings).
+
 -----
 
 ## Engines
