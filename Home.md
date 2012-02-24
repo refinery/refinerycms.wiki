@@ -19,19 +19,17 @@ We highly recommend you read the [guides on RefineryCMS.com](http://refinerycms.
 
 Start by reading through the [Getting Started with Refinery](http://refinerycms.com/edge-guides/getting-started-with-refinery) guide.
 
-### Resources
-
-#### [Engines](http://refinerycms.com/engines)
+### [Engines](http://refinerycms.com/engines)
 
 These are official and third-party engines that can be used to expand your site. Not all of these will work with the latest version of Refinery (version 2.0), so please ask on the [Google Group](http://groups.google.com/group/refinery-cms/) or IRC (irc.freenode.net/#refinerycms) until an updated listing becomes available.
 
 If you would like your engine added to the listing, please contact [@parndt](http://github.com/parndt).
 
-#### [Showcase](https://github.com/resolve/refinerycms/wiki/Example-Site-Showcase)
+### [Showcase](https://github.com/resolve/refinerycms/wiki/Example-Site-Showcase)
 
 Please feel free to add your work here.
 
-#### [[Refinery CMS Logos]]
+### [[Refinery CMS Logos]]
 
 Use these high quality logos to promote Refinery.
 
@@ -39,13 +37,11 @@ Use these high quality logos to promote Refinery.
 
 Check out the [[Begin Developing]] page. We appreciate all contributions, large or small!
 
-### Resources
-
-#### [[Roadmap]]
+### [[Roadmap]]
 
 Find out what's scheduled for the next versions of Refinery.
 
-#### [[Suggestions]]
+### [[Suggestions]]
 
 If you don't have time to contribute, feel free to add your ideas here.
 
