@@ -47,7 +47,7 @@ Internally, they are handled inside engines in two separate files. First, defaul
 
 -----
 
-### Namespacing for core engines has changed.
+### Namespacing for offical engines has changed.
 
 Now `Refinery::<Engine>::(Admin::)?(Model || Controller)` — for example, `Refinery::Blog::Post` or `Refinery::Blog::Admin::PostsController`.
 
