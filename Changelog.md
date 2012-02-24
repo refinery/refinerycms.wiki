@@ -1,4 +1,6 @@
-# Refinery 2.0 Changelog
+# Changelog
+
+# 2.0
 
 ## Workflow
 
