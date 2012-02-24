@@ -30,8 +30,6 @@ Menu API. [parndt] [Reference](https://groups.google.com/forum/#!topic/refinery-
 
 Add table edit ability for editor [kalabiyau]
 
-Add custom setting param to hash cache filenames [kalabiyau] https://github.com/resolve/refinerycms/issues/1322 
-
 ## [simi] ideas - bold = done
 
 1. Add delete specific translation button for single page
