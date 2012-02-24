@@ -1,5 +1,7 @@
 **If you are going to tackle an issue, please sign your name to it. If you are not going to have time to deal with the issue before February 28th, don't sign your name. If you can get some work but not all done, sign your name, indicate this, and create a pull request when you have to stop.**
 
+** If you finish something, cross it off by surrounding the item with 2 tildes (~).
+
 ## Triaged Bugs / Features
 
 ### Launch Must-Haves
@@ -20,7 +22,7 @@
 
 ### Launch Wants
 1. Confirm following engines work:
-    - Portfolio
+    - Portfolio — *robyurkowski*
     - Copywriting
     - Page Images
 1. Expand engine / form generator tests (#1285)
@@ -35,6 +37,46 @@
 
 ## Documentation
 
-Filling this out.
+Feel free to help revise; *robyurkowski* will be doing a final copy-edit.
 
+1. Revisions and clean-ups to existing guides (reproduced here for check-off):
+    1. Getting Started
+        1. Prerequisites
+        1. Getting Started
+        1. Attaching Refinery to an existing Rails app
+        1. Attaching Refinery as part of a larger Rails + Devise app
+        1. Attach Refinery CMS as a part of a larger Rails 3.1.x + Devise app
+    1. Advanced
+        1. Extending Controllers and Models with Decorators
+    1. Essentials
+        1. How to get help with Refinery
+        1. Translate Refinery into your language
+    1. Customizing Your Design
+        1. How to change Page Parts
+        1. How to override a view
+        1. How to override Javascripts
+    1. Extending with Engines
+        1. Tabbed fields in your engine's admin area
+        1. Creating Multiple Data-Tables in a single Engine
+        1. How to test your engine
+        1. How to add Marketable URLS to your Engine
+        1. How to translate your engine
+    1. Updating Refinery
+        1. How to update Refinery to the latest stable version
+        1. How to upgrade to Edge Refinery
+    1. Hosting
+        1. How to install Refinery on Heroku
+        1. How to use Amazon S3
+        1. How to use full page cache with Apache
+    1. Tips and Tricks
+        1. How to add an image gallery to pages
+        2. How to set up Google Analytics
+        3. How to redirect old pages
+        4. Titles and URLs in Refinery Pages
+1. Add new documentation
+    1. Transitioning from Refinery 1.0.x to Refinery 2.0
+    1. Form Generator
+    1. Adding new tabsets
+    1. PLEASE FILL THIS IN
+1. Press Release - *robyurkowski*
 -----
