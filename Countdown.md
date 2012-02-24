@@ -1,3 +1,9 @@
+# Countdown
+
+-----
+
+# 2.0
+
 **If you are going to tackle an issue, please sign your name to it. If you are not going to have time to deal with the issue before February 28th, don't sign your name. If you can get some work but not all done, sign your name, indicate this, and create a pull request when you have to stop.**
 
 ** If you finish something, cross it off by surrounding the item with 2 tildes (~).
