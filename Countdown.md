@@ -84,7 +84,7 @@ Feel free to help revise; *robyurkowski* will be doing a final copy-edit.
     1. Form Generator
     1. Adding new tabsets
     1. PLEASE FILL THIS IN
-1. Press Release - *robyurkowski*
+1. ~~Press Release - *robyurkowski*~~
 1. ~~Clean up Wiki - *robyurkowski*~~
 
 -----
