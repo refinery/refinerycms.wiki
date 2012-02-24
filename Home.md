@@ -37,6 +37,14 @@ Use these high quality logos to promote Refinery.
 
 Check out the [[Begin Developing]] page. We appreciate all contributions, large or small!
 
+### [[Changelog]]
+
+See what's been updated.
+
+### [[Countdown]]
+
+See what needs to happen before the release of the next version.
+
 ### [[Roadmap]]
 
 Find out what's scheduled for the next versions of Refinery.
