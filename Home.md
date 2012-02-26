@@ -49,7 +49,7 @@ See what needs to happen before the release of the next version.
 
 Find out what's scheduled for the next versions of Refinery.
 
-### [Feature Requests](http://github.com/resolve/refinerycms/issues/)
+### [Feature Requests](https://github.com/resolve/refinerycms/issues?labels=Feature+Request&state=open)
 
 If you don't have time to contribute, feel free to add your ideas here.
 
