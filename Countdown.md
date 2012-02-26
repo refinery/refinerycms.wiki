@@ -11,7 +11,7 @@
 ## Triaged Bugs / Features
 
 ### Launch Must-Haves
-1. Content Page refactoring (#1304)
+1. ~~Content Page refactoring (#1304)~~
 1. Triage Form Generator and potentially fix (#1323)
 1. Confirm following engines work:
     - Blog
