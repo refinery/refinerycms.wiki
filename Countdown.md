@@ -13,7 +13,7 @@
 ### Launch Must-Haves
 1. ~~Content Page refactoring (#1304)~~
 1. Triage Form Generator and potentially fix (#1323)
-1. Confirm that bin/refinerycms still works.
+1. ~~Confirm that bin/refinerycms still works.~~ NB: Heroku part
 1. Confirm following engines work:
     - Blog
     - News
@@ -48,9 +48,9 @@ Feel free to help revise; *robyurkowski* will be doing a final copy-edit.
 
 1. Revisions and clean-ups to existing guides (reproduced here for check-off):
     1. Getting Started
-        1. Prerequisites
-        1. Getting Started
-        1. Attaching Refinery to an existing Rails app
+        1. ~~Prerequisites~~
+        1. ~~Getting Started~~
+        1. ~~Attaching Refinery to an existing Rails app~~
         1. Attaching Refinery as part of a larger Rails + Devise app
         1. Attach Refinery CMS as a part of a larger Rails 3.1.x + Devise app
     1. Advanced
