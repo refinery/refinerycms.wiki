@@ -14,7 +14,7 @@
 1. ~~Content Page refactoring (#1304)~~
 1. ~~Triage Form Generator and potentially fix (#1323)~~ *parndt*
 1. ~~Confirm that bin/refinerycms still works.~~ NB: Heroku part (#1359)
-1. Confirm following extension work:
+1. ~~Confirm following extension work:~~
     - ~~Blog~~ *parndt*
     - ~~News~~ *ugisozols*
     - ~~Inquiries~~ *ugisozols*
