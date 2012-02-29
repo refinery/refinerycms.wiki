@@ -14,7 +14,7 @@
 1. ~~Content Page refactoring (#1304)~~
 1. ~~Triage Form Generator and potentially fix (#1323)~~ parndt
 1. ~~Confirm that bin/refinerycms still works.~~ NB: Heroku part (#1359)
-1. Confirm following engines work:
+1. Confirm following extension work:
     - ~~Blog~~ parndt
     - News
     - Inquiries
@@ -27,7 +27,7 @@
 -----
 
 ### Launch Wants
-1. Confirm following engines work:
+1. Confirm following extensions work:
     - Portfolio — *robyurkowski*
     - ~~Copywriting~~ parndt
     - Page Images
@@ -61,12 +61,12 @@ Feel free to help revise; *robyurkowski* will be doing a final copy-edit.
         1. How to change Page Parts
         1. How to override a view
         1. How to override Javascripts
-    1. Extending with Engines
-        1. Tabbed fields in your engine's admin area
-        1. Creating Multiple Data-Tables in a single Engine
-        1. How to test your engine
-        1. How to add Marketable URLS to your Engine
-        1. How to translate your engine
+    1. Extending with Extensions
+        1. Tabbed fields in your extensions's admin area
+        1. Creating Multiple Data-Tables in a single extension
+        1. How to test your extension
+        1. How to add Marketable URLS to your extension
+        1. How to translate your extension
     1. Updating Refinery
         1. How to update Refinery to the latest stable version
         1. How to upgrade to Edge Refinery
