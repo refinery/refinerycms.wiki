@@ -16,7 +16,7 @@
 1. ~~Confirm that bin/refinerycms still works.~~ NB: Heroku part (#1359)
 1. Confirm following extension work:
     - ~~Blog~~ parndt
-    - News
+    - ~~News~~ ugisozols
     - Inquiries
     - ~~Settings~~ parndt
     - Search
