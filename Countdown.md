@@ -12,16 +12,16 @@
 
 ### Launch Must-Haves
 1. ~~Content Page refactoring (#1304)~~
-1. ~~Triage Form Generator and potentially fix (#1323)~~ parndt
+1. ~~Triage Form Generator and potentially fix (#1323)~~ *parndt*
 1. ~~Confirm that bin/refinerycms still works.~~ NB: Heroku part (#1359)
 1. Confirm following extension work:
-    - ~~Blog~~ parndt
-    - ~~News~~ ugisozols
+    - ~~Blog~~ *parndt*
+    - ~~News~~ *ugisozols*
     - Inquiries
-    - ~~Settings~~ parndt
+    - ~~Settings~~ *parndt*
     - Search
-1. ~~Confirm/triage asset breakage in admin panel in production envs (#1287)~~ parndt
-1. ~~Confirm metadata for slugs not reloaded multiple times (#1295)~~ parndt
+1. ~~Confirm/triage asset breakage in admin panel in production envs (#1287)~~ *parndt*
+1. ~~Confirm metadata for slugs not reloaded multiple times (#1295)~~ *parndt*
 
 
 -----
@@ -29,7 +29,7 @@
 ### Launch Wants
 1. Confirm following extensions work:
     - Portfolio — *robyurkowski*
-    - ~~Copywriting~~ parndt
+    - ~~Copywriting~~ *parndt*
     - Page Images
 1. Expand engine / form generator tests (#1285)
 
