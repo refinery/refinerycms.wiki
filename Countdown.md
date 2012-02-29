@@ -19,7 +19,7 @@
     - ~~News~~ *ugisozols*
     - ~~Inquiries~~ *ugisozols*
     - ~~Settings~~ *parndt*
-    - Search
+    - ~~Search~~ *ugisozols*
 1. ~~Confirm/triage asset breakage in admin panel in production envs (#1287)~~ *parndt*
 1. ~~Confirm metadata for slugs not reloaded multiple times (#1295)~~ *parndt*
 
