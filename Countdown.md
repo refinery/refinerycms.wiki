@@ -12,17 +12,16 @@
 
 ### Launch Must-Haves
 1. ~~Content Page refactoring (#1304)~~
-1. Triage Form Generator and potentially fix (#1323)
-1. ~~Confirm that bin/refinerycms still works.~~ NB: Heroku part
+1. ~~Triage Form Generator and potentially fix (#1323)~~ parndt
+1. ~~Confirm that bin/refinerycms still works.~~ NB: Heroku part (#1359)
 1. Confirm following engines work:
-    - Blog
+    - ~~Blog~~ parndt
     - News
     - Inquiries
-    - Settings
+    - ~~Settings~~ parndt
     - Search
-1. Page types — backend preset tabsets (#1314)
-1. Confirm/triage asset breakage in admin panel in production envs (#1287)
-1. Confirm metadata for slugs not reloaded multiple times (#1295)
+1. ~~Confirm/triage asset breakage in admin panel in production envs (#1287)~~ parndt
+1. ~~Confirm metadata for slugs not reloaded multiple times (#1295)~~ parndt
 
 
 -----
@@ -30,7 +29,7 @@
 ### Launch Wants
 1. Confirm following engines work:
     - Portfolio — *robyurkowski*
-    - Copywriting
+    - ~~Copywriting~~ parndt
     - Page Images
 1. Expand engine / form generator tests (#1285)
 
