@@ -38,6 +38,7 @@
 ### Not in this Release
 1. Split front- and back-end into separate mountable engines — control backend path (#1300)
 1. Support for other editors than wym (#1326)
+1. Tabsets. (#1314)
 
 -----
 
@@ -53,7 +54,7 @@ Feel free to help revise; *robyurkowski* will be doing a final copy-edit.
         1. Attaching Refinery as part of a larger Rails + Devise app
         1. Attach Refinery CMS as a part of a larger Rails 3.1.x + Devise app
     1. Advanced
-        1. Extending Controllers and Models with Decorators
+        1. ~~Extending Controllers and Models with Decorators~~
     1. Essentials
         1. How to get help with Refinery
         1. Translate Refinery into your language
@@ -82,8 +83,7 @@ Feel free to help revise; *robyurkowski* will be doing a final copy-edit.
 1. Add new documentation
     1. Transitioning from Refinery 1.0.x to Refinery 2.0
     1. Form Generator
-    1. Adding new tabsets
-    1. PLEASE FILL THIS IN
+    1. ~~Adding new tabsets~~ NB: not until 2.1
 1. ~~Press Release - *robyurkowski*~~
 1. ~~Clean up Wiki - *robyurkowski*~~
 
