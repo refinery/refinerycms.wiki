@@ -1,5 +1,7 @@
 # Changelog
 
+This page is a work-in-progress; if you feel like there is something that should be mentioned here, feel free to add it!
+
 # 2.0
 
 ## Workflow
