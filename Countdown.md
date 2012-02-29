@@ -17,7 +17,7 @@
 1. Confirm following extension work:
     - ~~Blog~~ *parndt*
     - ~~News~~ *ugisozols*
-    - Inquiries
+    - ~~Inquiries~~ *ugisozols*
     - ~~Settings~~ *parndt*
     - Search
 1. ~~Confirm/triage asset breakage in admin panel in production envs (#1287)~~ *parndt*
