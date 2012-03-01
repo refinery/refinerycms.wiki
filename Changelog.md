@@ -6,13 +6,13 @@ This page is a work-in-progress; if you feel like there is something that should
 
 ## Workflow
 
-### You must run `rake db:seed` when installing an engine!
+### You must run `rake db:seed` when installing an extension!
 
-Engines no longer seed by default. The proper workflow to create an engine is now:
+Extensions no longer seed by default. The proper workflow to create an extension is now:
 
 ```
-# Add engine to your Gemfile
-rails g refinery:<your_engine>
+# Add extension to your Gemfile
+rails g refinery:<your_extension>
 rake db:migrate
 rake db:seed
 ```
@@ -21,19 +21,19 @@ rake db:seed
 
 ### Settings are now customized in the `config/initializers/refinery` directory, not in the admin back-end.
 
-All settings inside your Refinery application are now kept inside `config/initializers/refinery`. They're copied there when you generate your engine. 
+All settings inside your Refinery application are now kept inside `config/initializers/refinery`. They're copied there when you generate your extension. 
 
 -----
 
-### The Settings engine is no longer included as part of Refinery Core
+### The Settings extension is no longer included as part of Refinery Core
 
-Now as an installable engine located [here](https://github.com/parndt/refinerycms-settings).
+Now as an installable extension located [here](https://github.com/parndt/refinerycms-settings).
 
 -----
 
-## Engines
+## Extensions
 
-### Engines are now generated in a different format.
+### Extension are now generated in a different format.
 
 Now, use:
 
@@ -47,14 +47,14 @@ For more options, simple run:
 
 ### Settings are no longer handled by RefinerySetting
 
-Settings are no longer referred to as `RefinerySetting`, but as `Refinery::<Engine>.value`. For example, inside an engine named `Portfolio`, you might refer to `Refinery::Portfolio.approximate_ascii_for_i18n`.
+Settings are no longer referred to as `RefinerySetting`, but as `Refinery::<ExtensionNamespace>.value`. For example, inside an extension named `Portfolio`, you might refer to `Refinery::Portfolio.approximate_ascii_for_i18n`.
 
-Internally, they are handled inside engines in two separate files. First, default values are declared inside `lib/refinery/<engine_name>/configuration.rb` Secondly, the file that is interpreted when generating the engine is kept inside `lib/generators/refinery/<engine_name>/templates/config/initializers/<engine_name>.rb.erb`. You can see an example of the configuration file [here](https://github.com/resolve/refinerycms/blob/master/pages/lib/refinery/pages/configuration.rb), and you can see an example of the generator file [here](https://github.com/resolve/refinerycms/blob/master/pages/lib/generators/refinery/pages/templates/config/initializers/refinery/pages.rb.erb)
+Internally, they are handled inside extensions in two separate files. First, default values are declared inside `lib/refinery/<extension_name>/configuration.rb` Secondly, the file that is interpreted when generating the extension is kept inside `lib/generators/refinery/<extension_name>/templates/config/initializers/<extension_name>.rb.erb`. You can see an example of the configuration file [here](https://github.com/resolve/refinerycms/blob/master/pages/lib/refinery/pages/configuration.rb), and you can see an example of the generator file [here](https://github.com/resolve/refinerycms/blob/master/pages/lib/generators/refinery/pages/templates/config/initializers/refinery/pages.rb.erb)
 
 -----
 
-### Namespacing for official engines has changed.
+### Namespacing for official extensions has changed.
 
-Now `Refinery::<Engine>::(Admin::)?(Model || Controller)` — for example, `Refinery::Blog::Post` or `Refinery::Blog::Admin::PostsController`.
+Now `Refinery::<Extension>::(Admin::)?(Model || Controller)` — for example, `Refinery::Blog::Post` or `Refinery::Blog::Admin::PostsController`.
 
 -----
