@@ -37,7 +37,11 @@ Now as an installable engine located [here](https://github.com/parndt/refinerycm
 
 Now, use:
 
-`rails generate refinery:engine <model_name> field:type field:type field:type --engine=<engine_name>`
+`rails generate refinery:engine <model_name> field:type field:type field:type`
+
+For more options, simple run:
+
+`rails generate refinery:engine`
 
 -----
 
