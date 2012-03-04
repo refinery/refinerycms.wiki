@@ -4,12 +4,14 @@
 
 ## 2.2
 
+**To be released July 1, 2012. All features done by June 17th.**
+
 * Decouple WYMeditor ([Josef](https://github.com/simi) working on it)
 * Decouple Devise
 
 ## 2.1
 
-**To be released May 1, 2012. All features done by April 17th.**
+**Tentatively to be released May 1, 2012. All features done by April 17th.**
 
 * Better interface helper functions (*what does this mean?*)
 * Revised back-end interface
