@@ -1,5 +1,16 @@
 # Countdown
 
+# 2.1
+
+## Features
+
+- Tabset interface
+- Improved back-end UI
+
+## Bug Fixes
+
+- *Any*?
+
 -----
 
 # 2.0
