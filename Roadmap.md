@@ -9,7 +9,7 @@
 
 ## 2.1
 
-** To be released May 1, 2012. All features done by April 17th. **
+**To be released May 1, 2012. All features done by April 17th.**
 
 * Better interface helper functions (*what does this mean?*)
 * Revised back-end interface
