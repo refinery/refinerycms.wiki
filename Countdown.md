@@ -11,6 +11,11 @@
 
 - *Any*?
 
+## Housekeeping
+
+- Update JS dependencies
+- Move JS dependencies to /vendor/assets
+
 -----
 
 # 2.0
