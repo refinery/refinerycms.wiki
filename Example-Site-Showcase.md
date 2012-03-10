@@ -12,6 +12,7 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [EPI](http://epi.com/) - site that maintains a lot of information
 * [Dog-Wa](http://dog-wa.com/) - has ecommerce support (using a Resolve Digital engine)
 * [Marque Foods](http://marquefoods.com/) - medium sized dessert site
+* [Pretty Darn Funny](http://prettydarnfunny.com) - A video site showcasing funny videos
 * [Rogers Foundation](http://rogersfoundation.org)
 * [The Alternative Board](http://tabsmc.com/)
 * [Sudoku Real Edition for iPad](http://sudokurealedition.com/)
