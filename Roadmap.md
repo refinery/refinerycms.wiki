@@ -2,7 +2,7 @@
 
 * Refinery could potentially be functional on smartphones and mobile browsers with a lite interface.
 
-## 2.3
+## 2.3 / 3.0
 
 * Revised back-end interface
 
