@@ -1,21 +1,23 @@
 ## Unspecified Future
 
-* Mobile Application
-* Custom mount point for back-end — see #1300.
+* Refinery could potentially be functional on smartphones and mobile browsers with a lite interface.
+
+## 2.3
+
+* Revised back-end interface
 
 ## 2.2
 
-**To be released August 1, 2012. All features done by July 17th.**
+**To be released September 1, 2012. All features done by August 17th.**
 
 * Decouple WYMeditor ([Josef](https://github.com/simi) working on it)
-* Decouple Devise
+* Custom mount point for back-end — see #1300.
 
 ## 2.1
 
-**Tentatively to be released June 1, 2012. All features done by May 17th.**
+**Tentatively to be released July 1, 2012. All features done by June 17th.**
 
-* Better interface helper functions (*what does this mean?*)
-* Revised back-end interface
+* Decouple Devise
 
 ## 2.0
 
