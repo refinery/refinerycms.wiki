@@ -32,4 +32,3 @@
 * ~~Fully namespaced~~
 * ~~Testable command line interface (CLI)~~
 * ~~Settings for each engine instead of all lumped together in the setting section.~~
-* Better APIs (*what does this mean?*)
