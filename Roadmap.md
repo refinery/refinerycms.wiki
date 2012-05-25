@@ -5,6 +5,8 @@
 ## 2.3 / 3.0
 
 * Revised back-end interface
+* Versioning of content
+* User Rights Management
 
 ## 2.2
 
@@ -12,12 +14,14 @@
 
 * Decouple WYMeditor ([Josef](https://github.com/simi) working on it)
 * Custom mount point for back-end — see #1300.
+* Per user backend language
 
 ## 2.1
 
 **Tentatively to be released July 1, 2012. All features done by June 17th.**
 
 * Decouple Devise
+* User can edit their own account without Users tab
 
 ## 2.0
 
