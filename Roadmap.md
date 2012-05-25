@@ -12,9 +12,10 @@
 
 **To be released September 1, 2012. All features done by August 17th.**
 
-* Decouple WYMeditor ([Josef](https://github.com/simi) working on it)
+* Decouple WYMeditor; introduce Visual Editor API
 * Custom mount point for back-end — see #1300.
 * Per user backend language
+* Visual Editor link dialog API
 
 ## 2.1
 
