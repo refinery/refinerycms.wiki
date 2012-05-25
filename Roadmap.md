@@ -2,7 +2,7 @@
 
 * Refinery could potentially be functional on smartphones and mobile browsers with a lite interface.
 * Add a one-click 'save and insert' on the image picker
-* 
+* Improve Menu API
 
 ## 2.3 / 3.0
 
