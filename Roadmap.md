@@ -1,6 +1,8 @@
 ## Unspecified Future
 
 * Refinery could potentially be functional on smartphones and mobile browsers with a lite interface.
+* Add a one-click 'save and insert' on the image picker
+* 
 
 ## 2.3 / 3.0
 
@@ -23,6 +25,7 @@
 
 * Decouple Devise
 * User can edit their own account without Users tab
+* Delete single translation
 
 ## 2.0
 
