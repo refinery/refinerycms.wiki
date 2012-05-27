@@ -9,6 +9,7 @@
 * Versioning of content
 * User Rights Management
 * Improve Menu API
+* Backup and Restore functionality
 
 ## 2.2
 
