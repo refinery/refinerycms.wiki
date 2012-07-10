@@ -91,3 +91,5 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Code Genome inc.](http://www.codegenome.com)
 * [Theo Wanne](http://theowanne.com)
 * [XIGA Technology](http://xiga.info) - A simple website of a company, Vietnam.
+* [Micha Theiner](http://www.michatheiner.com) - Photographer, England.
+* [Livia Makrinus](http://livia.makrinus.name) - Science Counselor, Germany.
