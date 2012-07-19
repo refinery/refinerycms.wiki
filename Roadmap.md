@@ -13,16 +13,12 @@
 
 ## 2.2
 
-**To be released September 1, 2012. All features done by August 17th.**
-
 * Decouple WYMeditor; introduce Visual Editor API
 * Custom mount point for back-end — see #1300.
 * Per user backend language
 * Visual Editor link dialog API
 
 ## 2.1
-
-**Tentatively to be released July 1, 2012. All features done by June 17th.**
 
 * Decouple Devise
 * User can edit their own account without Users tab
