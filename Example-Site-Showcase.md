@@ -94,3 +94,4 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Micha Theiner](http://www.michatheiner.com) - Photographer, England.
 * [Livia Makrinus](http://livia.makrinus.name) - Science Counselor, Germany.
 * [The Goat's Toe](http://www.thegoatstoe.co.uk) - A Live Music Bar and Restaurant. Bangor, Northern Ireland.
+* [Vessel HQ](http://www.vesselhq.com)
