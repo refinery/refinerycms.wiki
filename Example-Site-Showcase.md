@@ -1,6 +1,6 @@
 If you've got a site live using Refinery CMS add it to the list to show others what you can do with Refinery.
 
-If your site is really great and you'd like it to be featured on [[http://refinerycms.com/showcase]] then send [[stevenheidel|http://github.com/stevenheidel]] a message on Github.
+If your site is really great and you'd like it to be featured on [[http://refinerycms.com/showcase]] then send [[robyurkowski|http://github.com/robyurkowski]] a message on Github.
 
 * [29 Steps](http://29steps.co.uk) - Ruby on rails software development company. Uses Refinery::Portfolio plugin with Refinery CMS and Backbone.js
 
