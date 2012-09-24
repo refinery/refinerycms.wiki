@@ -14,7 +14,7 @@
 ## 2.2
 
 * Decouple WYMeditor; introduce Visual Editor API
-* Custom mount point for back-end — see #1300.
+* Custom mount point for back-end — see [#1300](https://github.com/refinery/refinerycms/issues/1300).
 * Per user backend language
 * Visual Editor link dialog API
 
