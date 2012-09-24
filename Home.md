@@ -25,7 +25,7 @@ These are official and third-party engines that can be used to expand your site.
 
 If you would like your engine added to the listing, please contact [@parndt](http://github.com/parndt).
 
-### [Showcase](https://github.com/resolve/refinerycms/wiki/Example-Site-Showcase)
+### [Showcase](https://github.com/refinery/refinerycms/wiki/Example-Site-Showcase)
 
 Please feel free to add your work here.
 
@@ -49,7 +49,7 @@ See what needs to happen before the release of the next version.
 
 Find out what's scheduled for the next versions of Refinery.
 
-### [Feature Requests](https://github.com/resolve/refinerycms/issues?labels=Feature+Request&state=open)
+### [Feature Requests](https://github.com/refinery/refinerycms/issues?labels=Feature+Request&state=open)
 
 If you don't have time to contribute, feel free to add your ideas here.
 
