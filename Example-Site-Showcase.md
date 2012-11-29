@@ -96,3 +96,4 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Livia Makrinus](http://livia.makrinus.name) - Science Counselor, Germany.
 * [The Goat's Toe](http://www.thegoatstoe.co.uk) - A Live Music Bar and Restaurant. Bangor, Northern Ireland.
 * [Vessel HQ](http://www.vesselhq.com)
+* [Roamlocal](http://www.roamlocal.com) - Private walking tours using an interactive iPad presentation covering San Francisco's history.
