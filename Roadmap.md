@@ -8,21 +8,22 @@
 * Revised back-end interface
 * Versioning of content
 * User Rights Management
-* Improve Menu API
+* Further improve Menu API
 * Backup and Restore functionality
+* Decouple WYMeditor; introduce Visual Editor API
+* Visual Editor link dialog API
+* Decouple Devise
 
 ## 2.2
 
-* Decouple WYMeditor; introduce Visual Editor API
-* Custom mount point for back-end — see [#1300](https://github.com/refinery/refinerycms/issues/1300).
 * Per user backend language
-* Visual Editor link dialog API
+* User can edit their own account without Users tab
+* Delete single translation
 
 ## 2.1
 
-* Decouple Devise
-* User can edit their own account without Users tab
-* Delete single translation
+* ~~Custom mount point for back-end — see [#1300](https://github.com/refinery/refinerycms/issues/1300) and [#2050](https://github.com/refinery/refinerycms/issues/2050)~~
+* ~~Improve Menu API~~
 
 ## 2.0
 
