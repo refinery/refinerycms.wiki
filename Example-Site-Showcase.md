@@ -2,6 +2,7 @@ If you've got a site live using Refinery CMS add it to the list to show others w
 
 If your site is really great and you'd like it to be featured on [[http://refinerycms.com/showcase]] then send [[robyurkowski|http://github.com/robyurkowski]] a message on Github.
 
+* [Vintage Festival](http://www.vintagefestival.co.uk) - uses a number of custom engine including Resolve Digital engines.
 * [29 Steps](http://29steps.co.uk) - Ruby on rails software development company. Uses Refinery::Portfolio plugin with Refinery CMS and Backbone.js
 
 * [Pet ResQ 911](http://PetResQ911.org/) - A non-profit Animal Rescue in Tennessee. "A Public Security Force For Companion Animals" 
@@ -10,7 +11,6 @@ If your site is really great and you'd like it to be featured on [[http://refine
 
 * [Advantage Gate Products](http://advantagegateproducts.com/) - good example of the portfolio plugin under "Image Gallery"
 
-* [Vintage Festival](http://www.vintagefestival.co.uk) - uses a number of custom engine including Resolve Digital engines.
 * [Tramontana Accountants](http://www.tramontana.com.au)
 * [SF Advertiser](http://www.sfadvertiser.com/) - full custom web app with Refinery
 * [EPI](http://epi.com/) - site that maintains a lot of information
