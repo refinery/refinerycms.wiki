@@ -10,6 +10,7 @@ If your site is really great and you'd like it to be featured on [[http://refine
 
 * [Advantage Gate Products](http://advantagegateproducts.com/) - good example of the portfolio plugin under "Image Gallery"
 
+* [Vintage Festival](http://www.vintagefestival.co.uk) - uses a number of custom engine including Resolve Digital engines.
 * [Tramontana Accountants](http://www.tramontana.com.au)
 * [SF Advertiser](http://www.sfadvertiser.com/) - full custom web app with Refinery
 * [EPI](http://epi.com/) - site that maintains a lot of information
