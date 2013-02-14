@@ -2,7 +2,7 @@
 
 ## Setup
 
-Go here [[http://refinerycms.com/guides/how-to-contribute-to-refinery-development]] if you need help getting the source checked out.
+Go here [[http://refinerycms.com/guides/contributing-to-refinery]] if you need help getting the source checked out.
 
 ## Code Organization
 
