@@ -41,7 +41,6 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Telegraph Hill Center](http://tel-hi.org/)
 * [Tres McKinney Design](http://www.tresmckinneydesign.com/)
 * [Un Po Pazzo](http://www.unpopazzo.com/)
-* [WorldBridge Servizi Linguistici](http://worldbridge.it) - Italian Language Services Provider
 * [Smmm](http://batismmm.com/)
 * [TravelStore Business Travel](http://tscorporate.com/)
 * [TravelStore Honeymoons](http://tshoneymoons.com/)
@@ -101,5 +100,6 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [The Goat's Toe](http://www.thegoatstoe.co.uk) - A Live Music Bar and Restaurant. Bangor, Northern Ireland.
 * [Vessel HQ](http://www.vesselhq.com)
 * [Roamlocal](http://www.roamlocal.com) - Private walking tours using an interactive iPad presentation covering San Francisco's history.
-* [WeddingBook](http://weddingbook.com.mx/) - Online wedding planner, Mexico
 * [Tigre Pictures](http://tigrepictures.com/) - Website and portfolio of film production company, Mexico
+* [WeddingBook](http://weddingbook.com.mx/) - Online wedding planner, Mexico
+* [WorldBridge Servizi Linguistici](http://worldbridge.it) - Italian Language Services Provider
