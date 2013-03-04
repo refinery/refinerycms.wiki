@@ -41,7 +41,7 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Telegraph Hill Center](http://tel-hi.org/)
 * [Tres McKinney Design](http://www.tresmckinneydesign.com/)
 * [Un Po Pazzo](http://www.unpopazzo.com/)
-* [WorldBridge.t](http://worldbridge.it) - Italian Language Services Provider
+* [WorldBridge Servizi Linguistici](http://worldbridge.it) - Italian Language Services Provider
 * [Smmm](http://batismmm.com/)
 * [TravelStore Business Travel](http://tscorporate.com/)
 * [TravelStore Honeymoons](http://tshoneymoons.com/)
