@@ -103,4 +103,5 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Roamlocal](http://www.roamlocal.com) - Private walking tours using an interactive iPad presentation covering San Francisco's history.
 * [Tigre Pictures](http://tigrepictures.com/) - Website and portfolio of film production company, Mexico
 * [WeddingBook](http://weddingbook.mx/) - Online wedding planner, Mexico
-* [WorldBridge Servizi Linguistici](http://worldbridge.it) - Italian Language Services Provider
+* [WorldBridge Servizi Linguistici](http://worldbridge.it) - Language Services Provider, responsive design, Italy.
+* [Prealpi Computer Formazione](http://prealpicomputer.com) - Training Center, responsive design, Italy.
