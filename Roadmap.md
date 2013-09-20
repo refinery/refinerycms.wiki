@@ -1,5 +1,7 @@
 ## 2.1
 
+**Released August 5, 2013.**
+
 * ~~Custom mount point for back-end — see [#1300](https://github.com/refinery/refinerycms/issues/1300) and [#2050](https://github.com/refinery/refinerycms/issues/2050)~~
 * ~~Improve Menu API~~
 
