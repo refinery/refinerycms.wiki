@@ -83,7 +83,6 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [El Arbol Restaurant](http://elarbolrestaurant.com) - Austin, TX
 * [Stips](http://stips.se/)
 * [Scandicjobs](http://www.scandicjobs.com/)
-* [Ashrafuzzaman](http://www.ashrafuzzaman.com/)
 * [Huys11 Mannenmode](http://www.huys11.nl/) - Dutch fashion (offline) store 
 * [UKCAT](http://www.medify.co.uk/)
 * [Oyun](http://kecioyun.com/)
@@ -92,6 +91,8 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Campanas y Relojes Rosas](http://www.campanasrosas.es/)
 * [Dive Centre HQ](http://www.divecentrehq.com)
 * [Ashrafuzzaman](http://www.ashrafuzzaman.com) - A personal website for A.K.M. Ashrafuzzaman
+* [Zahiduzzaman](http://www.zahiduzzaman.com) - A personal website for A K M Zahiduzzaman
+* [Sympatico software LLC.](http://www.sympaticosoftware.com) - A website for Sympaticosoftware LLC.
 * [Sprouts Farmers Market](http://www.sprouts.com)
 * [Code Genome inc.](http://www.codegenome.com)
 * [Theo Wanne](http://theowanne.com)
