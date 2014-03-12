@@ -55,4 +55,4 @@ If you don't have time to contribute, feel free to add your ideas here.
 * **[[http://refinerycms.com/guides]]** - Guides (great starting point)
 * **[[http://group.refinerycms.org]]** - Google Group
 * **[[http://api.refinerycms.org]]** - API/Developer Documentation
-* **[[http://github.com/resolve/refinerycms]]** - Code
+* **[[http://github.com/refinery/refinerycms]]** - Code
