@@ -104,3 +104,4 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [WorldBridge Vacanze Studio](http://worldbridge.it) - Language Services Provider, responsive design, Italy.
 * [Prealpi Computer Formazione](http://prealpicomputer.com) - Training Center, responsive design, Italy.
 * [Viaggi In Iran](http://viaggiiniran.it) - Italy to Iran travel agency.
+* [Applegate](http://www.applegate.com) - Applegate - Organic & Natural Meats
