@@ -12,6 +12,7 @@ There is a temporary solution :
 * https://github.com/refinery/refinerycms-i18n/pull/51
 
 How could we improve it ?
+How menu presenter will display translated links ?
 
 ## Useful links
 * https://github.com/svenfuchs/routing-filter
