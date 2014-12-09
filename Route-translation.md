@@ -7,7 +7,7 @@ At this time, we could use :
 * Wrap all frontend engine routes with a method
 * Use a config to enable/disable i18n routes
 
-The is a temp solution : 
+There is a temp solution : 
 * https://github.com/refinery/refinerycms-inquiries/pull/158
 * https://github.com/refinery/refinerycms-i18n/pull/51
 
