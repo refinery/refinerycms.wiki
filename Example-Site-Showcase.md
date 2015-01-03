@@ -30,6 +30,7 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Honey Bear Trees](http://www.honeybeartrees.com/)
 * [Siegel Consulting Services](http://www.lizasiegel.com/)
 * [Moore Design](http://www.mooredesigngroup.com/)
+* [GarageTek Australia](http://www.garagetek.com.au/)
 * [G&H Comms](http://www.ghcomms.co.nz/)
 * [Pamela Pennington Studios](http://www.pamelapenningtonstudios.com/)
 * [Claus Rademacher](http://www.clausrademacher.com/)
