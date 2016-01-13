@@ -1,3 +1,10 @@
+## 3.0
+
+**Released September 19, 2015**
+
+See the [Changelog](https://github.com/refinery/refinerycms/blob/master/changelog.md) for me informations 
+
+
 ## 2.1
 
 **Released August 5, 2013.**
