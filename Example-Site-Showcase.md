@@ -102,9 +102,9 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Roamlocal](http://www.roamlocal.com) - Private walking tours using an interactive iPad presentation covering San Francisco's history.
 * [Tigre Pictures](http://tigrepictures.com/) - Website and portfolio of film production company, Mexico
 * [WeddingBook](http://weddingbook.mx/) - Online wedding planner, Mexico
-* [NemboWeb](http://nemboweb.it) - Web Agency, Italy.
+* [NemboWeb Guida HTML](http://nemboweb.com/corsi/webmaster-tutorial/guida-html) - Web Agency, Italy.
 * [WorldBridge](http://worldbridge.it) - Language Services Provider, responsive design, Italy.
-* [Prealpi Computer Formazione](http://prealpicomputer.com) - Training Center, responsive design, Italy.
+* [Pavimenti in Resina PuntoZero](http://puntozero.org/resina-epossidica/pavimenti-in-resina-artistici) - Artisan business, Milan, Italy.
 * [Viaggi In Iran](http://viaggiiniran.it) - Italy to Iran travel agency.
 * [Applegate](http://www.applegate.com) - Applegate - Organic & Natural Meats
 * [Soomo Learning](http://www.soomolearning.com/) - Marketing site of webtexts.com, USA. 
