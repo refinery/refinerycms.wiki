@@ -5,7 +5,6 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [National Geographic Maps](http://www.natgeomaps.com)
 * [Vintage Festival](http://www.vintagefestival.co.uk) - uses a number of custom engine including Resolve Digital engines.
 * [29 Steps](http://29steps.co.uk) - Ruby on rails software development company. Uses Refinery::Portfolio plugin with Refinery CMS and Backbone.js
-* [Pet ResQ 911](http://PetResQ911.org/) - A non-profit Animal Rescue in Tennessee. "A Public Security Force For Companion Animals"
 * [Bolivian Express](http://www.bolivianexpress.org/) - Bolivia's biggest English language publication.
 * [Advantage Gate Products](http://advantagegateproducts.com/) - good example of the portfolio plugin under "Image Gallery"
 * [CatchTop](http://catchtop.com/) - provide one stop solutions for many merchants with Refinery and Rails.
@@ -91,7 +90,6 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Campanas y Relojes Rosas](http://www.campanasrosas.es/)
 * [Dive Centre HQ](http://www.divecentrehq.com)
 * [Ashrafuzzaman](http://www.ashrafuzzaman.com) - A personal website for A.K.M. Ashrafuzzaman
-* [Zahiduzzaman](http://www.zahiduzzaman.com) - A personal website for A K M Zahiduzzaman
 * [Sympatico software LLC.](http://www.sympaticosoftware.com) - A website for Sympaticosoftware LLC.
 * [Sprouts Farmers Market](http://www.sprouts.com)
 * [Code Genome inc.](http://www.codegenome.com)
