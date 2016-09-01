@@ -1,3 +1,16 @@
+
+## Backlog
+
+* Improve menus creation
+
+## 4.0
+
+* New admin UI
+
+## 3.1
+
+* Rails 5.0 support
+
 ## 3.0
 
 **Released September 19, 2015**
