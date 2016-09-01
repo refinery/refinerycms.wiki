@@ -1,7 +1,7 @@
 
 ## Backlog
 
-* Improve menus creation
+* Improve menus creation (cache, multiple menus)
 
 ## 4.0
 
