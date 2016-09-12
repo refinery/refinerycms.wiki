@@ -2,6 +2,16 @@ If you've got a site live using Refinery CMS add it to the list to show others w
 
 If your site is really great and you'd like it to be featured on [[http://refinerycms.com/showcase]] then send [[robyurkowski|http://github.com/robyurkowski]] a message on Github.
 
+## Websites currently powered by Refinery CMS
+
+* [Jambette](http://www.jambette.com/en) - Manufacturing - Refinery CMS 3.x + Spree 3.1.x website
+* [Groupe TAQ](http://www.groupetaq.com) - Services - Refinery CMS 3.x
+* [J.A. Larue](http://www.jalarue.com/en) - Manufacturing - Refinery CMS 3.x
+* [Papineau International](http://www.papineauintl.com/en) - Transport - Refinery CMS 3.x
+* [Punch Through](https://punchthrough.com) - Services - Refinery CMS 3.x - Hardware consultancy based in San Francisco, CA and Minneapolis, MN
+
+## Websites powered by Refinery CMS
+
 * [National Geographic Maps](http://www.natgeomaps.com)
 * [Vintage Festival](http://www.vintagefestival.co.uk) - uses a number of custom engine including Resolve Digital engines.
 * [29 Steps](http://29steps.co.uk) - Ruby on rails software development company. Uses Refinery::Portfolio plugin with Refinery CMS and Backbone.js
@@ -109,4 +119,3 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Applegate](http://www.applegate.com) - Applegate - Organic & Natural Meats
 * [Soomo Learning](http://www.soomolearning.com/) - Marketing site of webtexts.com, USA. 
 * [Tappeti Persiani Herati](http://herati.it) - Persian Rugs Seller in Italy
-* [Punch Through](https://punchthrough.com) - Hardware consultancy based in San Francisco, CA and Minneapolis, MN
