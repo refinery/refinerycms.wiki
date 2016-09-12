@@ -1,6 +1,6 @@
 If you've got a site live using Refinery CMS add it to the list to show others what you can do with Refinery.
 
-If your site is really great and you'd like it to be featured on [[http://refinerycms.com/showcase]] then send [[robyurkowski|http://github.com/robyurkowski]] a message on Github.
+If your site is really great and you'd like it to be featured on [[http://refinerycms.com/showcase]] then send [[Brice Sanchez|http://github.com/bricesanchez]] a message on Github.
 
 ## Websites currently powered by Refinery CMS
 
