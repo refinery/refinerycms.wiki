@@ -9,6 +9,7 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [J.A. Larue](http://www.jalarue.com/en) - Manufacturing - Refinery CMS 3.x
 * [Papineau International](http://www.papineauintl.com/en) - Transport - Refinery CMS 3.x
 * [Punch Through](https://punchthrough.com) - Services - Refinery CMS 3.x - Hardware consultancy based in San Francisco, CA and Minneapolis, MN
+* [Dax Entertainment](http://daxentertainment.com) - Event - Refinery CMS 3.x - DJ & Event Services in Northern California
 
 ## Websites powered by Refinery CMS
 
@@ -119,4 +120,3 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Applegate](http://www.applegate.com) - Applegate - Organic & Natural Meats
 * [Soomo Learning](http://www.soomolearning.com/) - Marketing site of webtexts.com, USA. 
 * [Tappeti Persiani Herati](http://herati.it) - Persian Rugs Seller in Italy
-* [Dax Entertainment](http://daxentertainment.com) - DJ & Event Services in Northern California
