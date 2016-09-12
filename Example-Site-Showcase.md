@@ -11,7 +11,7 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Punch Through](https://punchthrough.com) - Services - Refinery CMS 3.x - Hardware consultancy based in San Francisco, CA and Minneapolis, MN
 * [Dax Entertainment](http://daxentertainment.com) - Event - Refinery CMS 3.x - DJ & Event Services in Northern California
 
-## Websites powered by Refinery CMS
+## Websites which were powered by Refinery CMS
 
 * [National Geographic Maps](http://www.natgeomaps.com)
 * [Vintage Festival](http://www.vintagefestival.co.uk) - uses a number of custom engine including Resolve Digital engines.
