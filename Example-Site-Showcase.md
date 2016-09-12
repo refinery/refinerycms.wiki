@@ -119,3 +119,4 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Applegate](http://www.applegate.com) - Applegate - Organic & Natural Meats
 * [Soomo Learning](http://www.soomolearning.com/) - Marketing site of webtexts.com, USA. 
 * [Tappeti Persiani Herati](http://herati.it) - Persian Rugs Seller in Italy
+* [Dax Entertainment](http://daxentertainment.com) - DJ & Event Services in Northern California
