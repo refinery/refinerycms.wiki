@@ -16,7 +16,7 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [WorldBridge](http://worldbridge.it) - Language Services Provider, responsive design, Italy.
 * [NemboWeb](http://nemboweb.com) - Web Agency, Italy.
 
-### Refinery CMS 2.x
+### Refinery CMS =< 2.x
 
 * [Viaggi In Iran](http://viaggiiniran.it) - Italy to Iran travel agency.
 * [Applegate](http://www.applegate.com) - Applegate - Organic & Natural Meats
@@ -29,6 +29,14 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Code Genome inc.](http://www.codegenome.com)
 * [Campanas y Relojes Rosas](http://www.campanasrosas.es/)
 * [En Masse Entertainment](http://www.enmasse.com/)
+* [Refinery CMS](http://www.refinerycms.com)
+* [Good Works Foundation](http://www.goodworks.org/)
+* [Barbra Bright Design](http://www.barbrabrightdesign.com/)
+* [Visual Thinking Strategies](http://www.vtshome.org/)
+* [Electrochem Solutions](http://electro-chem.com/)
+* [Pamela Pennington Studios](http://www.pamelapenningtonstudios.com/)
+* [G&H Comms](http://www.ghcomms.co.nz/)
+* [Design Alaska](http://www.designalaska.com/)
 
 ## Websites which were powered by Refinery CMS
 
@@ -47,69 +55,4 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Pretty Darn Funny](http://prettydarnfunny.com) - A video site showcasing funny videos
 * [Rogers Foundation](http://rogersfoundation.org)
 * [The Alternative Board](http://tabsmc.com/)
-* [M & M Marine](http://www.mmmarinetn.com/) - New and used boat dealership located in Tennessee 
-* [Sudoku Real Edition for iPad](http://sudokurealedition.com/)
-* [California Government Business Travel Program](http://www.caltravelstore.com/)
-* [NCDCA](http://drywallca.org/)
-* [Really Useful Resources for iPhone](http://www.reallyusefulresources.com/)
-* [Glanville Associates](http://glanvilleassociates.com/)
-* [Yoga Health Center](http://www.yogahealthcenter.com/)
-* [Design Alaska](http://www.designalaska.com/)
-* [La Cheim](http://www.lacheim.org/)
-* [Honey Bear Trees](http://www.honeybeartrees.com/)
-* [Siegel Consulting Services](http://www.lizasiegel.com/)
-* [Moore Design](http://www.mooredesigngroup.com/)
-* [GarageTek Australia](http://www.garagetek.com.au/)
-* [G&H Comms](http://www.ghcomms.co.nz/)
-* [Pamela Pennington Studios](http://www.pamelapenningtonstudios.com/)
-* [Claus Rademacher](http://www.clausrademacher.com/)
-* [Rise Krag Inc](http://www.risekraginc.com/)
-* [Seismic fix](http://www.seismicfix.com/)
-* [Electrochem Solutions](http://www.electrochemsolutions.com/)
-* [Ekle](http://www.ekle.com.tr/)
-* [Electrochem Solutions](http://electro-chem.com/)
-* [Telegraph Hill Center](http://tel-hi.org/)
-* [Tres McKinney Design](http://www.tresmckinneydesign.com/)
-* [Un Po Pazzo](http://www.unpopazzo.com/)
-* [Smmm](http://batismmm.com/)
-* [TravelStore Business Travel](http://tscorporate.com/)
-* [TravelStore Honeymoons](http://tshoneymoons.com/)
-* [Mediterranean Summer](http://mediterraneansummer.com/)
-* [Volochef](http://volochef.com/)
-* [Revolution Foods: Products](http://products.revfoods.com/)
-* [Revolution Foods](http://revfoods.com/)
-* [Students Rising Above](http://studentsrisingabove.org/)
-* [DCC Architects](http://dccarchitects.com/)
-* [Spark Program](http://www.sparkprogram.org/)
-* [Beals Alliance](http://www.bealsalliance.com/)
-* [8020world Management Consulting](http://8020world.com/) - the "Case Study" section shows Refinery + MIT Simile in action
-* [Visual Thinking Strategies](http://www.vtshome.org/)
-* [Soda Foundation](http://www.sodafoundation.org/)
-* [New Door Ventures](http://www.newdoor.org/)
-* [Art Concepts](http://www.artconcepts.com/)
-* [Remodel Without Remorse](http://www.remodelwithoutremorse.com/)
-* [Interior Dimensions](http://www.interior-dimensions.biz/)
-* [Next Step Learning Center](http://nextsteplc.org/)
-* [The Nulogy Corporation](http://www.nulogy.com)
-* [NHMH](http://www.nhmh.org/)
-* [Heather And French](http://www.heatherandfrench.com/)
-* [Project B](http://www.projectb.com/)
-* [Luminae Souter](http://www.luminae-souter.com/)
-* [Barbra Bright Design](http://www.barbrabrightdesign.com/)
-* [Dick Bright Music](http://www.dickbrightmusic.com/)
-* [Jewish Federation of Silicon Valley](http://www.jvalley.org/)
-* [Good Works Foundation](http://www.goodworks.org/)
-* [Grand Gate Designs](http://www.grandgatedesigns.com/)
-* [Ruby on Rails NZ](http://rubyonrails.co.nz/)
-* [Resolve Digital](http://www.resolvedigital.com)
-* [Refinery CMS](http://www.refinerycms.com)
-* [scrum.dk](http://scrum.dk)
-* [Network Redux](http://www.networkredux.com)
-* [Orchard Hills Church](http://www.orchardhillschurch.org)
-* [Canadian Youth Assembly](http://cya-ajc.ca)
-* [OnTask Rehab](http://ontask.ca)
-* [Living Sky Web](http://livingskyweb.ca)
-* [El Arbol Restaurant](http://elarbolrestaurant.com) - Austin, TX
-* [Stips](http://stips.se/)
-* [Scandicjobs](http://www.scandicjobs.com/)
-* [Huys11 Mannenmode](http://www.huys11.nl/) - Dutch fashion (offline) store
+* [M & M Marine](http://www.mmmarinetn.com/) - New and used boat dealership located in Tennessee
