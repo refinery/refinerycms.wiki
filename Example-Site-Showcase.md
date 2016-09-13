@@ -4,12 +4,31 @@ If your site is really great and you'd like it to be featured on [[http://refine
 
 ## Websites currently powered by Refinery CMS
 
+### Refinery CMS 3.x
+
 * [Jambette](http://www.jambette.com/en) - Manufacturing - Refinery CMS 3.x + Spree 3.1.x website
-* [Groupe TAQ](http://www.groupetaq.com) - Services - Refinery CMS 3.x
-* [J.A. Larue](http://www.jalarue.com/en) - Manufacturing - Refinery CMS 3.x
-* [Papineau International](http://www.papineauintl.com/en) - Transport - Refinery CMS 3.x
-* [Punch Through](https://punchthrough.com) - Services - Refinery CMS 3.x - Hardware consultancy based in San Francisco, CA and Minneapolis, MN
-* [Dax Entertainment](http://daxentertainment.com) - Event - Refinery CMS 3.x - DJ & Event Services in Northern California
+* [Groupe TAQ](http://www.groupetaq.com) - Services
+* [J.A. Larue](http://www.jalarue.com/en) - Manufacturing
+* [Papineau International](http://www.papineauintl.com/en) - Transport
+* [Punch Through](https://punchthrough.com) - Services - Hardware consultancy based in San Francisco, CA and Minneapolis, MN
+* [Dax Entertainment](http://daxentertainment.com) - Event - DJ & Event Services in Northern California
+* [Pavimenti in Resina PuntoZero](http://puntozero.org/) - Artisan business, Milan, Italy.
+* [WorldBridge](http://worldbridge.it) - Language Services Provider, responsive design, Italy.
+* [NemboWeb](http://nemboweb.com) - Web Agency, Italy.
+
+### Refinery CMS 2.x
+
+* [Viaggi In Iran](http://viaggiiniran.it) - Italy to Iran travel agency.
+* [Applegate](http://www.applegate.com) - Applegate - Organic & Natural Meats
+* [Soomo Learning](http://www.soomolearning.com/) - Marketing site of webtexts.com, USA. 
+* [Tappeti Persiani Herati](http://herati.it) - Persian Rugs Seller in Italy
+* [Tigre Pictures](http://tigrepictures.com/) - Website and portfolio of film production company, Mexico
+* [Livia Makrinus](http://livia.makrinus.name) - Science Counselor, Germany.
+* [Micha Theiner](http://www.michatheiner.com) - Photographer, England.
+* [Theo Wanne](http://theowanne.com)
+* [Code Genome inc.](http://www.codegenome.com)
+* [Campanas y Relojes Rosas](http://www.campanasrosas.es/)
+* [En Masse Entertainment](http://www.enmasse.com/)
 
 ## Websites which were powered by Refinery CMS
 
@@ -93,30 +112,4 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [El Arbol Restaurant](http://elarbolrestaurant.com) - Austin, TX
 * [Stips](http://stips.se/)
 * [Scandicjobs](http://www.scandicjobs.com/)
-* [Huys11 Mannenmode](http://www.huys11.nl/) - Dutch fashion (offline) store 
-* [UKCAT](http://www.medify.co.uk/)
-* [Oyun](http://kecioyun.com/)
-* [Teambox](http://teambox.com/)
-* [En Masse Entertainment](http://www.enmasse.com/)
-* [Campanas y Relojes Rosas](http://www.campanasrosas.es/)
-* [Dive Centre HQ](http://www.divecentrehq.com)
-* [Ashrafuzzaman](http://www.ashrafuzzaman.com) - A personal website for A.K.M. Ashrafuzzaman
-* [Sympatico software LLC.](http://www.sympaticosoftware.com) - A website for Sympaticosoftware LLC.
-* [Sprouts Farmers Market](http://www.sprouts.com)
-* [Code Genome inc.](http://www.codegenome.com)
-* [Theo Wanne](http://theowanne.com)
-* [XIGA Technology](http://xiga.info) - A simple website of a company, Vietnam.
-* [Micha Theiner](http://www.michatheiner.com) - Photographer, England.
-* [Livia Makrinus](http://livia.makrinus.name) - Science Counselor, Germany.
-* [The Goat's Toe](http://www.thegoatstoe.co.uk) - A Live Music Bar and Restaurant. Bangor, Northern Ireland.
-* [Vessel HQ](http://www.vesselhq.com)
-* [Roamlocal](http://www.roamlocal.com) - Private walking tours using an interactive iPad presentation covering San Francisco's history.
-* [Tigre Pictures](http://tigrepictures.com/) - Website and portfolio of film production company, Mexico
-* [WeddingBook](http://weddingbook.mx/) - Online wedding planner, Mexico
-* [NemboWeb Guida HTML](http://nemboweb.com/corsi/webmaster-tutorial/guida-html) - Web Agency, Italy.
-* [WorldBridge](http://worldbridge.it) - Language Services Provider, responsive design, Italy.
-* [Pavimenti in Resina PuntoZero](http://puntozero.org/resina-epossidica/pavimenti-in-resina-artistici) - Artisan business, Milan, Italy.
-* [Viaggi In Iran](http://viaggiiniran.it) - Italy to Iran travel agency.
-* [Applegate](http://www.applegate.com) - Applegate - Organic & Natural Meats
-* [Soomo Learning](http://www.soomolearning.com/) - Marketing site of webtexts.com, USA. 
-* [Tappeti Persiani Herati](http://herati.it) - Persian Rugs Seller in Italy
+* [Huys11 Mannenmode](http://www.huys11.nl/) - Dutch fashion (offline) store
