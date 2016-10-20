@@ -16,6 +16,8 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [WorldBridge](http://worldbridge.it) - Language Services Provider, responsive design, Italy.
 * [NemboWeb](http://nemboweb.com) - Web Agency, Italy.
 * [Tramontana Accountants](http://www.tramontana.com.au)
+* [Focus](https://focus.org) and [Focus on Campus](https://focusoncampus.org/home) - Campus Ministry - multi-site on single Refinery install
+* [Glass Canvas](https://glasscanvas.io) - Creative Agency
 
 ### Refinery CMS =< 2.x
 
