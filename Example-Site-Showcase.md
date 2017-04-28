@@ -6,6 +6,7 @@ If your site is really great and you'd like it to be featured on [[http://refine
 
 ### Refinery CMS 3.x
 
+* [SO RGO 1957](http://sorgo1957.org) - Sochi branch of the Russian Geographical Society
 * [AquaStarUg](http://www.aquastarug.ru) - Web Shop based on [refinerycms-products](https://github.com/bisscomm/refinerycms-products) gem, Russia
 * [Jambette](http://www.jambette.com/en) - Manufacturing - Refinery CMS 3.x + Spree 3.1.x website
 * [Groupe TAQ](http://www.groupetaq.com) - Services
