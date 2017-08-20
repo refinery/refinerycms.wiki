@@ -15,7 +15,7 @@ Here is what sets Refinery apart from the others (our guiding principles):
 
 ## New to Refinery?
 
-We highly recommend you read the [guides on RefineryCMS.com](http://refinerycms.com/edge-guides). This wiki is not kept up-to-date with the above guides; it is primarily used to support the development of the framework.
+We highly recommend you read the [guides on RefineryCMS.com](http://refinerycms.com/guides). This wiki is not kept up-to-date with the above guides; it is primarily used to support the development of the framework.
 
 Start by reading through the [Getting Started with Refinery](http://refinerycms.com/edge-guides/getting-started) guide.
 
