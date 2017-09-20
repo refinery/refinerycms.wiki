@@ -2,14 +2,11 @@
 ## Backlog
 
 * Improve menus creation (cache, multiple menus)
+* New admin UI
 
 ## 4.0
 
-* New admin UI
-
-## 3.1
-
-* Rails 5.0 support
+* Rails 5.1 support
 
 ## 3.0
 
