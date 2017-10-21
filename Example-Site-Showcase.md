@@ -16,8 +16,8 @@ If your site is really great and you'd like it to be featured on [[http://refine
 * [Punch Through](https://punchthrough.com) - Services - Hardware consultancy based in San Francisco, CA and Minneapolis, MN
 * [Dax Entertainment](http://daxentertainment.com) - Event - DJ & Event Services in Northern California
 * [Pavimenti in Resina PuntoZero](http://puntozero.org/) - Artisan business, Milan, Italy.
-* [WorldBridge](http://worldbridge.it) - Language Services Provider, responsive design, Italy.
-* [NemboWeb](http://nemboweb.com) - Web Agency, Italy.
+* [WorldBridge](http://worldbridge.it) - Language School and Services Provider, Italy.
+* [Corsidia](https://corsidia.com) - Education Marketing Agency, Italy.
 * [Tramontana Accountants](http://www.tramontana.com.au)
 * [Focus](https://focus.org) and [Focus on Campus](https://focusoncampus.org/home) - Campus Ministry - multi-site on single Refinery install
 * [Glass Canvas](https://glasscanvas.io) - Creative Agency
