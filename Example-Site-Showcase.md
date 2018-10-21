@@ -4,6 +4,10 @@ If your site is really great and you'd like it to be featured on [[http://refine
 
 ## Some websites currently powered by Refinery CMS
 
+### Refinery CMS 4.x
+
+* [towards](https://towards.ch) - Agile software development with Ruby in Basel, Switzerland
+
 ### Refinery CMS 3.x
 
 * [Refinery CMS](http://www.refinerycms.com)
