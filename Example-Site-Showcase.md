@@ -6,7 +6,7 @@ If your site is really great and you'd like it to be featured on [[http://refine
 
 ### Refinery CMS 4.x
 
-* [towards](https://towards.ch) - Agile software development with Ruby in Basel, Switzerland
+* [towards](https://towards.ch) - Agile web development, author of the [Gleis Ruby on Rails PaaS](https://gleis.cloud), Switzerland
 
 ### Refinery CMS 3.x
 
