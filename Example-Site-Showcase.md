@@ -6,6 +6,8 @@ If your site is really great and you'd like it to be featured on [[http://refine
 
 ### Refinery CMS 4.x
 
+*[E-Commerce Demo](https://refinery-snipcart.herokuapp.com/) - Here's an example of an ecommerce site we made (quickly) using Ruby on Rails and RefineryCMS. 
+
 * [towards](https://towards.ch) - Agile web development, author of the [Gleis Ruby on Rails PaaS](https://gleis.cloud), Switzerland
 
 ### Refinery CMS 3.x
